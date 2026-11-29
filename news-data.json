@@ -1,440 +1,153 @@
 {
-  "updatedAt": "2026-11-28T20:27:37.783Z",
+  "updatedAt": "2026-11-29T01:31:19.143Z",
   "categories": {
-    "정치": [
-      {
-        "rank": 1,
-        "title": "강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박",
-        "source": "한겨레",
-        "category": "정치",
-        "time": "7시간 전",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDZpZkl5UFhuWGROaWU1eDlqWnoySkU4cWxMZDJqVFNyOEFZX1ZFc0RXbWNMc001cE5EZzVQWERDWmtTRzgzWWFEUVdlV3doM1JmR2hxSFhLcW1nOENOeXFZX3lOamhjRGtZ?oc=5",
-        "views": 93033,
-        "pubDate": "Sat, 28 Nov 2026 12:50:00 GMT",
-        "trending": "up",
-        "trendPercent": 49,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDZpZkl5UFhuWGROaWU1eDlqWnoySkU4cWxMZDJqVFNyOEFZX1ZFc0RXbWNMc001cE5EZzVQWERDWmtTRzgzWWFE…",
-        "keywords": [
-          "강금실",
-          "중국",
-          "특별고문",
-          "박근혜"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "토요일 포근, 일요일 반짝 추위…초겨울 날씨, 슈퍼 엘니뇨 ‘롤코’ 탔다",
-        "source": "한겨레",
-        "category": "정치",
-        "time": "7시간 전",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PZVhlcEV2QmZadm01ZDdrQUc0cjNUMHREeUJ5MDlsTWhCcTc0ZGZpcS03RjM2ZzZGMEpnNjBDUmtIQzB1Y2d6LXFXaGw0eFd1MmhoMUVaaFZFLW9vV2E3YWR6cDNrdFdMTVFpSldOTm9mUQ?oc=5",
-        "views": 47687,
-        "pubDate": "Sat, 28 Nov 2026 12:50:00 GMT",
-        "trending": "up",
-        "trendPercent": 37,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9PZVhlcEV2QmZadm01ZDdrQUc0cjNUMHREeUJ5MDlsTWhCcTc0ZGZpcS03RjM2ZzZGMEpnNjBDUmtIQzB1Y2d6LXFX…",
-        "keywords": [
-          "토요일",
-          "포근",
-          "일요일",
-          "반짝"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "아시아 최대 규모 동해 GS AI데이터센터 첫 삽…최대 120조원",
-        "source": "연합뉴스",
-        "category": "정치",
-        "time": "17시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1penppMHc1bExJS0JDaV9RY0NHQXNiNVp4SXY4eklwellMcmQ5eVpSUWpnUy0yUl9JZFlnNnozcWFQMzhFZDJwM0Vhb0w3WVNtUF9seXRZWGVHWFXSAWBBVV95cUxORXJNNXMyNlFER0JiODc0V1B3NkNvUGVzUlNpeGlMX244Uk1BNjVWMW5Camg5OXVMWnZyOWY2WlhMRlhlV185NXZIdWE5ZE5JYzI2eDhiMG9BN3pfM0VlLWE?oc=5",
-        "views": 37589,
-        "pubDate": "Sat, 28 Nov 2026 03:03:02 GMT",
-        "trending": "up",
-        "trendPercent": 46,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1penppMHc1bExJS0JDaV9RY0NHQXNiNVp4SXY4eklwellMcmQ5eVpSUWpnUy0yUl9JZFlnNnozcWFQMzhFZDJwM0Vh…",
-        "keywords": [
-          "아시아",
-          "최대",
-          "규모",
-          "동해"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "국민의힘 \"민주당서도 반대하는 조희대 탄핵, 즉각 중단해야\"",
-        "source": "MBC 뉴스",
-        "category": "정치",
-        "time": "20시간 전",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JcGgzb1ZEUUVuNjIzQVZnZUU5cHpQVXFhZ21COVRBZ2FFc1lVMFIxT2hYRzRVNW5uZDdLTlVoU0hnb2ttemR5MXhqSlVZVzk0UC12VXJrZ1Bsc0pLZHNRV3R1UmRNU28tUDVqa2YzNlNNSWRLMy1tUdIBeEFVX3lxTE5mTUdGZEdMNmhXOERvLTRNQWJkNWFJaS14M2tuLTlLNF8zOENGSWt6TnJraWlrX282aHRYNThKODZMRUtlVWNtLWQ2T3BMMldqajJ3M25MM2RNYVZpcHo5UExHVmtlMUZOWXhSOHJTVGp6QXZVNVA4Yg?oc=5",
-        "views": 27864,
-        "pubDate": "Sat, 28 Nov 2026 00:19:18 GMT",
-        "trending": "neutral",
-        "trendPercent": 46,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1JcGgzb1ZEUUVuNjIzQVZnZUU5cHpQVXFhZ21COVRBZ2FFc1lVMFIxT2hYRzRVNW5uZDdLTlVoU0hnb2ttemR5MXhq…",
-        "keywords": [
-          "국민의힘",
-          "민주당서도",
-          "반대하는",
-          "조희대"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "[속보] 대만 지방선거 야당 '11대10' 신승…타이베이·신베이 수성",
-        "source": "연합뉴스",
-        "category": "정치",
-        "time": "5시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PazF2S0kzb05CY0FVUkZpWDBpcG93X21oMzNxYzRWMEFLYjhtV2R3Ym5kNWNQbGkxV3BZVW1HZjY2RnZ4N3J4NFdSOGxScUdobXd4SVpGdFQ3MHPSAWBBVV95cUxNWG5sMlhDVXNyWkEwbmpFU3EybmVRbEZPTHZVZ210dVI5dVlFeGtDNDFwN2JBbWxXMUFUZ1hPdHlzNlN4WVRpak9aLVVTT29hN3hmLU40RVhVSUxBcFZSSkc?oc=5",
-        "views": 24817,
-        "pubDate": "Sat, 28 Nov 2026 15:26:39 GMT",
-        "trending": "down",
-        "trendPercent": 9,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PazF2S0kzb05CY0FVUkZpWDBpcG93X21oMzNxYzRWMEFLYjhtV2R3Ym5kNWNQbGkxV3BZVW1HZjY2RnZ4N3J4NFdS…",
-        "keywords": [
-          "속보",
-          "대만",
-          "지방선거",
-          "야당"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "광명 아파트 신축 공사현장서 60대 작업자 추락해 숨져",
-        "source": "연합뉴스",
-        "category": "정치",
-        "time": "14시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92eV9HMHdOT3ZaOV9qeDUxVHF5bkJ1bEFxbC1OUThfUndXRUVFSnlRbUQ0dnVNaHU1WkNOSzI5cWlqRUJoN2F4LVlCdVRHMl9vUXRob1ZRRnVXUm_SAWBBVV95cUxONXFvSVdfaDg2MzEwQldyT0ZOOXpISVRsWXV6MGx2cnZOdkxjNVpRMVBsajhLZ3lHSS1EUjNZLWk1bWhfRXhqSHJKb1RyQm9XT2R4ZWxwa19aUnB5Z083cjM?oc=5",
-        "views": 15627,
-        "pubDate": "Sat, 28 Nov 2026 06:24:36 GMT",
-        "trending": "neutral",
-        "trendPercent": 39,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE92eV9HMHdOT3ZaOV9qeDUxVHF5bkJ1bEFxbC1OUThfUndXRUVFSnlRbUQ0dnVNaHU1WkNOSzI5cWlqRUJoN2F4LVlC…",
-        "keywords": [
-          "광명",
-          "아파트",
-          "신축",
-          "공사현장서"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "철도노조 준법투쟁 후 첫 주말…\"광역전철 105대 지연\"",
-        "source": "연합뉴스TV",
-        "category": "정치",
-        "time": "10시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aWV9QcDVfQ01RVUk5OWxORDM1c0dKYUs2QzhKd2R6a2ZLUVVSQWxUN3NILXRRbE9yOUN3UDVMMlRLTnZUUlAxTWUzLTAyN0FGQ3RhYnJaUm5JNWFaYUtvUENQVGNBYWc?oc=5",
-        "views": 14166,
-        "pubDate": "Sat, 28 Nov 2026 10:06:00 GMT",
-        "trending": "down",
-        "trendPercent": 23,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aWV9QcDVfQ01RVUk5OWxORDM1c0dKYUs2QzhKd2R6a2ZLUVVSQWxUN3NILXRRbE9yOUN3UDVMMlRLTnZUUlAxTWUz…",
-        "keywords": [
-          "철도노조",
-          "준법투쟁",
-          "주말",
-          "광역전철"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "이 대통령, 성형외과 후기 조작 사건에 “국민 속여 돈 버는 범죄, 엄정 대응”",
-        "source": "한겨레",
-        "category": "정치",
-        "time": "7시간 전",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02MGtzT0hCRVZWcEtZU1Fad3FuUks1QXhHaEtlMGpTY2Q0M1kzMHFVNDFuZmRuT1NybDhPLXNTSmUxRnExNXR4NmVfaG9HWHhWU01YSlRzWi1pYmN4N1ozOVhvZjVQaGp2b0NyVA?oc=5",
-        "views": 17313,
-        "pubDate": "Sat, 28 Nov 2026 12:50:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 31,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE02MGtzT0hCRVZWcEtZU1Fad3FuUks1QXhHaEtlMGpTY2Q0M1kzMHFVNDFuZmRuT1NybDhPLXNTSmUxRnExNXR4NmVf…",
-        "keywords": [
-          "대통령",
-          "성형외과",
-          "후기",
-          "조작"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "제주 강풍에 피해 잇따라…하늘길·뱃길도 차질",
-        "source": "KBS 뉴스",
-        "category": "정치",
-        "time": "10시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxM1NBYkUwYWVsdS1HNUJVbE5DdG1LLXNLcnpPQ1RUQ3M4MXZDMmtPazdtYmhHUURXNllxV3UzczdKWDUxYVBpTmtadXJTcVFzbmpOdTRTRHhBd3c?oc=5",
-        "views": 16741,
-        "pubDate": "Sat, 28 Nov 2026 10:13:00 GMT",
-        "trending": "down",
-        "trendPercent": 11,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxM1NBYkUwYWVsdS1HNUJVbE5DdG1LLXNLcnpPQ1RUQ3M4MXZDMmtPazdtYmhHUURXNllxV3UzczdKWDUxYVBpTmta…",
-        "keywords": [
-          "제주",
-          "강풍에",
-          "피해",
-          "잇따라"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "장동혁 \"대법원장 탄핵 전에 이재명 먼저 탄핵해야\"",
-        "source": "MBC 뉴스",
-        "category": "정치",
-        "time": "12시간 전",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XLWZXcWRqR1kySV9maUR3WC16NnRfQXVYaThMa2NsT0ZHYnF2SkpQTmlPaG1tY1k3N240VmdxZ1ZaUGRKRUpkUHJ0MzgwU181X0EtLWtMZVNVUXVtd19TQ3pGVmszUS1KZ2gtblpNSy0zNGIxa0UzQdIBeEFVX3lxTE9tTDcwMVBGVjNNQTJOb2FFOGNkRGVxbHp5TG5nT3M0dmhFVUpJMkdSRndRTklVbGswWXlpSlpTSkJnY3ZGT0dnTnJ5V0JKQ0YyU05xTEFVNjlsQXNqWTlQODVLa25OeUxBUGRlbkNnUHJkNkFtcjU2bw?oc=5",
-        "views": 15873,
-        "pubDate": "Sat, 28 Nov 2026 08:11:40 GMT",
-        "trending": "neutral",
-        "trendPercent": 18,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5XLWZXcWRqR1kySV9maUR3WC16NnRfQXVYaThMa2NsT0ZHYnF2SkpQTmlPaG1tY1k3N240VmdxZ1ZaUGRKRUpkUHJ0…",
-        "keywords": [
-          "장동혁",
-          "대법원장",
-          "탄핵",
-          "전에"
-        ]
-      }
-    ],
-    "경제": [
-      {
-        "rank": 1,
-        "title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
-        "source": "연합인포맥스",
-        "category": "경제",
-        "time": "19시간 전",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5cEJia3FWSlU3SWdLV1dTd3pHZzhvd0ZEcWZKUFpMNzJ6eVBxdDjSAXRBVV95cUxQNzl1UVUzQ3gwQ2lrNV93dVVnVVZIWDZ6Z3VIRXlRRDd3WkdMaHhJUzM1WTBmRGw2VGQ0OVNDb2EzMlJEeGVnN1ZRWGh1c2dOdXk1RlVkX3JUY2xRSGFrS294bWVFZWQ5WGRrYnV2cnRCQXEtTA?oc=5",
-        "views": 94276,
-        "pubDate": "Sat, 28 Nov 2026 00:27:54 GMT",
-        "trending": "up",
-        "trendPercent": 45,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5…",
-        "keywords": [
-          "외환",
-          "글로벌",
-          "달러",
-          "강세에도"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "다음 주 청문회 앞둔 젠슨 황, 세계 증시도 '촉각'",
-        "source": "YTN",
-        "category": "경제",
-        "time": "6시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LVDFtNXVjSVh3dVczd2JNcVZpSWp6eFpZVXRvcUc1ZkdacHlQQWNkeUsySnhPM0d4LTdEMklLUXhlbVJWSkg5TWx0UW5LR3c3UzQwU3k5M3dmSEluT2c?oc=5",
-        "views": 47990,
-        "pubDate": "Sat, 28 Nov 2026 13:59:00 GMT",
-        "trending": "up",
-        "trendPercent": 20,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LVDFtNXVjSVh3dVczd2JNcVZpSWp6eFpZVXRvcUc1ZkdacHlQQWNkeUsySnhPM0d4LTdEMklLUXhlbVJWSkg5TWx0…",
-        "keywords": [
-          "다음",
-          "청문회",
-          "앞둔",
-          "젠슨"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-        "source": "KBS 뉴스",
-        "category": "경제",
-        "time": "8시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9od2JLZGdLMElaLTFvR3l3VjJwX0xNMW1jMURqNjhDaTY2WHNUcFZCMFZfSGxXSW1kRk85UUs5a3g2SC1ldm1nTW1TZXl1enotaU5Dcnp0bnNoakFzSmh5Y0FhYUJ2dw?oc=5",
-        "views": 35492,
-        "pubDate": "Sat, 28 Nov 2026 12:05:00 GMT",
-        "trending": "up",
-        "trendPercent": 7,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9od2JLZGdLMElaLTFvR3l3VjJwX0xNMW1jMURqNjhDaTY2WHNUcFZCMFZfSGxXSW1kRk85UUs5a3g2SC1ldm1nTW1TZXl1enot…",
-        "keywords": [
-          "엔비디아",
-          "블랙웰",
-          "중국",
-          "반입"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "[다음주 경제] 증안펀드 가동 윤곽…한은 잠재성장률 추정치도",
-        "source": "연합뉴스",
-        "category": "경제",
-        "time": "21시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX2hnbnJTM00yMWl3cldMVHVRNElLU3kwSnhfanZFNjEtUWdDYTU5aG9HUUh3eHlhYnRadHFwYkx5SG8zUXNVRmM3cnd6WllMNHNLclFxN3lFbGvSAWBBVV95cUxOUXAyZmg5eHVndUs5SEJtV09GS1Z3SVRMejRzQWU5aXRhcjJ4YlVPYXJTSU5VSlNXb1NqY1ktclVNaDM5OEUzNnBZR0dReEJTaVJQU3B3ZUR4akd1b19xVWE?oc=5",
-        "views": 30356,
-        "pubDate": "Fri, 27 Nov 2026 23:24:32 GMT",
-        "trending": "neutral",
-        "trendPercent": 14,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX2hnbnJTM00yMWl3cldMVHVRNElLU3kwSnhfanZFNjEtUWdDYTU5aG9HUUh3eHlhYnRadHFwYkx5SG8zUXNVRmM3…",
-        "keywords": [
-          "다음주",
-          "경제",
-          "증안펀드",
-          "가동"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀",
-        "source": "한겨레",
-        "category": "경제",
-        "time": "7시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZTcyVWR2aXp0dlk0SThEZ2tIekF3SFVDemRLMmQwN0hDNzJPQlBKQU5ZUXRGRE0xOFNwMVB0MHFoWDdOcmx3OU0wM1I1SHNCcENKbjV0WXlJTUNOUG5uV05IYndDdw?oc=5",
-        "views": 23496,
-        "pubDate": "Sat, 28 Nov 2026 12:54:00 GMT",
-        "trending": "down",
-        "trendPercent": 21,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZTcyVWR2aXp0dlk0SThEZ2tIekF3SFVDemRLMmQwN0hDNzJPQlBKQU5ZUXRGRE0xOFNwMVB0MHFoWDdOcmx3OU0w…",
-        "keywords": [
-          "대마도",
-          "배편까지",
-          "동낸",
-          "반값"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "포스코 노사, 진통 끝 임금협상 마무리…동투 위기 넘겼다",
-        "source": "지디넷코리아",
-        "category": "경제",
-        "time": "4시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VdGJSem1Ucl90MVNUZGprS3JzQnN4VkVGcTQ4TFVuWmRFYUFiWXA5Sk1kUkV6a0RQdFo2UDNkbHNTbUhfUGlXRVc4NGZ6NnJSTW5wQjhB?oc=5",
-        "views": 22254,
-        "pubDate": "Sat, 28 Nov 2026 15:39:00 GMT",
-        "trending": "down",
-        "trendPercent": 43,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VdGJSem1Ucl90MVNUZGprS3JzQnN4VkVGcTQ4TFVuWmRFYUFiWXA5Sk1kUkV6a0RQdFo2UDNkbHNTbUhfUGlXRVc4…",
-        "keywords": [
-          "포스코",
-          "노사",
-          "진통",
-          "임금협상"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "[단독] MBK, 비대위 동의 없이 피해자 발언 담은 보도자료 배포…인용 내용도 도마",
-        "source": "하이뉴스",
-        "category": "경제",
-        "time": "8시간 전",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMb3lBLVh4cTlyc1p5U3N6SlF1WnlHMUhhX1owYkdMYldpRllCVEFMc1VyaFhVWFd5eGQ3b2RZVk5yeFpha3R1RWJKaXBRZHRaT2xHUzVxTDRtU0JTN05scEE3d24zS25VZDhQcFN3VllUaXZh?oc=5",
-        "views": 17478,
-        "pubDate": "Sat, 28 Nov 2026 11:42:07 GMT",
-        "trending": "down",
-        "trendPercent": 33,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBMb3lBLVh4cTlyc1p5U3N6SlF1WnlHMUhhX1owYkdMYldpRllCVEFMc1VyaFhVWFd5eGQ3b2RZVk5yeFpha3R1RWJK…",
-        "keywords": [
-          "단독",
-          "MBK",
-          "비대위",
-          "동의"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "[뉴욕유가] 중동 공급 불안과 OPEC 균열 재료 교차 속 하락",
-        "source": "연합인포맥스",
-        "category": "경제",
-        "time": "22시간 전",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNjJqWmdOLTdIbXF1ZG9Kblg1OUlMY3VqeGFDRFBrd2UyQVlPRW9qUE01OUdZcnhXSnRneXI3Q1BuV1BQNmYwS01PX0o5RG1RdnRYeW9KTDVUejFqeG1NREhXbGhwTXhKeFZZMGFNOGU?oc=5",
-        "views": 19022,
-        "pubDate": "Fri, 27 Nov 2026 22:26:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 35,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNjJqWmdOLTdIbXF1ZG9Kblg1OUlMY3VqeGFDRFBrd2UyQVlPRW9qUE01OUdZcnhXSnRneXI3Q1BuV1BQNmYwS01P…",
-        "keywords": [
-          "뉴욕유가",
-          "중동",
-          "공급",
-          "불안과"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "금요일 오밤중에 직원 400명 ‘소집령’…이해욱 DL회장 ‘갑질 논란’ 또 도마에",
-        "source": "경향신문",
-        "category": "경제",
-        "time": "14시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsV1BUeVMwS2ZGMGFLdHJ2SmNyb2VLUjFXcTJqSTMzLVhnUnozWUFEU1l3VmFtb3ZrcV9yU0dKT2V5aEcxcnJacXZla3k1dG9kd1lUUlA5bjg0QdIBX0FVX3lxTE5WcERnN2dkQmlpNml1eTYweUN1TXJXVC1haHFoa08yM25WVHJEbmRyNnM1elBsSzR5Ri1CTnIzSXctRzBoelVZbzk0WUhDOHpsdHRFY3FRRHBlcEZMbFJN?oc=5",
-        "views": 12710,
-        "pubDate": "Sat, 28 Nov 2026 06:18:00 GMT",
-        "trending": "down",
-        "trendPercent": 27,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsV1BUeVMwS2ZGMGFLdHJ2SmNyb2VLUjFXcTJqSTMzLVhnUnozWUFEU1l3VmFtb3ZrcV9yU0dKT2V5aEcxcnJacXZl…",
-        "keywords": [
-          "금요일",
-          "오밤중에",
-          "직원",
-          "400명"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "한은, 2027년 경제성장률 4.1% 예상…연쇄가중법이 만든 착시?",
-        "source": "세계일보",
-        "category": "경제",
-        "time": "12시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OZHNneFVzZVBVZGtfcFd2Q3RNSVRrLTFaTV9Mb2R1enpzUTk4QUNmMzhSSkI0MzI3cnZLMzd0ZmdZYjVZMmVJbXZGcmxlOVFt0gFUQVVfeXFMTmlpOFp0VV8wUG5Hd2tUYXFTbERVX19IaUtPLUUzci02NzgyN1lQV0dfc2RCMnBXN25qd0RDNW50NGo5YTIydDc4bzBqczJ0MW5wV053?oc=5",
-        "views": 11776,
-        "pubDate": "Sat, 28 Nov 2026 08:20:15 GMT",
-        "trending": "neutral",
-        "trendPercent": 22,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OZHNneFVzZVBVZGtfcFd2Q3RNSVRrLTFaTV9Mb2R1enpzUTk4QUNmMzhSSkI0MzI3cnZLMzd0ZmdZYjVZMmVJbXZG…",
-        "keywords": [
-          "한은",
-          "2027년",
-          "경제성장률",
-          "41"
-        ]
-      }
-    ],
+    "정치": [],
+    "경제": [],
     "세계": [
       {
         "rank": 1,
-        "title": "희비 엇갈린 대만 지방선거…집권 민진당 '탄력'·국민당 '고민'",
-        "source": "연합뉴스",
+        "title": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력",
+        "source": "연합뉴스TV",
         "category": "세계",
-        "time": "55분 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NYmxnMkY5ZG96RXhXc0hfNDByMG1rUTZIZDU1LXlndGQ0bWRVb2ltNW4tVkdzUVJ2dE16WmlNOFpwVDI0amVXMkc3UXpVMGEyR3l5OUc1MGtDZlHSAWBBVV95cUxQVDBTbVU2VGtHTi1FUzZFNDBoWkRYdkFqb09yUm8taTdWVTE3UEstU2I1RnJKUHZHTnM2QnlWVk9md3g5MjVuWWQxb1hWbWVGVHlJaU1hMGdmeUdfUldMdG0?oc=5",
-        "views": 96009,
-        "pubDate": "Sat, 28 Nov 2026 19:31:46 GMT",
+        "time": "1시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5",
+        "views": 97507,
+        "pubDate": "Sat, 28 Nov 2026 23:58:00 GMT",
         "trending": "up",
-        "trendPercent": 36,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NYmxnMkY5ZG96RXhXc0hfNDByMG1rUTZIZDU1LXlndGQ0bWRVb2ltNW4tVkdzUVJ2dE16WmlNOFpwVDI0amVXMkc3…",
+        "trendPercent": 6,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtE…",
         "keywords": [
-          "희비",
-          "엇갈린",
-          "대만",
-          "지방선거"
+          "스페인",
+          "총선",
+          "돌입",
+          "보수"
         ]
       },
       {
         "rank": 2,
-        "title": "100회 맞은 뉴욕 추수감사절 행진…올해도 '케데헌' 더피 떴다",
+        "title": "러 '약한 고리' 때리는 우크라…러 정유시설 3곳 타격",
         "source": "연합뉴스",
         "category": "세계",
-        "time": "1시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMU1fVVJsQzhfcV8xRVZJTkN1X0pPSEFJNkNWbTF4bmFodGpxX3daUllpZkh3WlE2WF9lcmtCbmpodHVLT29Od2NfNE81eUc5bjU4RUJCOEF3ckXSAWBBVV95cUxOendYaDUtaW9YY25vbmVISmVSeDFTd25wN2ZHYjEwSVFfSjFHS1lZNFhmMWI1SzJmRjM0dmIzcmdQOFJycmZuTVFySXVEMHl3aVJpVEZkT2o5VllEYV81NTc?oc=5",
-        "views": 49424,
-        "pubDate": "Sat, 28 Nov 2026 18:49:01 GMT",
+        "time": "9시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVVRCU1QxandMOGRiTHF0U2VSRTBmSGhOS1J1T0FMcW9UUGdlenZaVFlZWTNvMnRlZVhvSGxqYjg2Ml9jTThXN3otb3d0RVB6aDViVzlqMHVIMWvSAWBBVV95cUxPU2FsYnQ5M05QNXR1MEVTb05sVXNyODNkZG9wTS1EMGI4SmNDUUM0X19PZEZReEVGdVpzeUl3MjVhdlZLaE1hdDBWVFRrNzBLZ295LWQ4cnZoQnpvd2k0RUQ?oc=5",
+        "views": 50614,
+        "pubDate": "Sat, 28 Nov 2026 16:09:19 GMT",
         "trending": "up",
-        "trendPercent": 21,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMU1fVVJsQzhfcV8xRVZJTkN1X0pPSEFJNkNWbTF4bmFodGpxX3daUllpZkh3WlE2WF9lcmtCbmpodHVLT29Od2Nf…",
+        "trendPercent": 10,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVVRCU1QxandMOGRiTHF0U2VSRTBmSGhOS1J1T0FMcW9UUGdlenZaVFlZWTNvMnRlZVhvSGxqYjg2Ml9jTThXN3ot…",
         "keywords": [
-          "100회",
-          "맞은",
-          "뉴욕",
-          "추수감사절"
+          "약한",
+          "고리",
+          "때리는",
+          "우크라"
         ]
       },
       {
         "rank": 3,
+        "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+        "source": "MBC 뉴스",
+        "category": "세계",
+        "time": "4시간 전",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZjFJQmVhRWhtdW5CZE5QTTMxcVBCcG93Vjd2Q25lYnIyM0lIcklCWFh4dWxzN3BZcGdrWFptZWE5OTJDRW10TmVpQVp3bkl0ZEU2alZHVjFxMTBnQXBJX1pPVFZJR3NoMURkaFdCU2tTbFN50gF0QVVfeXFMTzRpellSR3pGd1dCMlN4d3NxWGMzbERpM0p6c2JjWmtzTUFpdFVucWpzd0o1VGxMakZoWFVCai10cXNTa0dsRTNfOUp3UHJOX1M3Ul9LVEFOdG9fdkVZNWVsczRSUHlISDhjalRjZklhTmVSS0w?oc=5",
+        "views": 32336,
+        "pubDate": "Sat, 28 Nov 2026 21:10:07 GMT",
+        "trending": "up",
+        "trendPercent": 13,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZjFJQmVhRWhtdW5CZE5QTTMxcVBCcG93Vjd2Q25lYnIyM0lIcklCWFh4dWxzN3BZcGdrWFptZWE5OTJDRW10TmVpQVp3bkl0…",
+        "keywords": [
+          "사우디",
+          "연합군",
+          "남부",
+          "향하던"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "\"단둥 철로 주변 가림막 등장\"…내달 초 북중정상회담 가능성",
+        "source": "한국경제",
+        "category": "세계",
+        "time": "1시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ScHdPazVLakM0dHNCLWNudFY4UTNJNDE3emFtbXVFRkN2QUE1d1pWOHRXQXBpOHdNdjBjTU0yY3c2LVpDdnlINXRoUmU0MXFxMVRUaWI2SGU0dw?oc=5",
+        "views": 28285,
+        "pubDate": "Sat, 28 Nov 2026 23:42:08 GMT",
+        "trending": "neutral",
+        "trendPercent": 18,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ScHdPazVLakM0dHNCLWNudFY4UTNJNDE3emFtbXVFRkN2QUE1d1pWOHRXQXBpOHdNdjBjTU0yY3c2LVpDdnlINXRo…",
+        "keywords": [
+          "단둥",
+          "철로",
+          "주변",
+          "가림막"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "중국 샤먼 코앞 대만 섬, 국민당후보 당선으로 주목받는 진먼다오",
+        "source": "뉴스핌",
+        "category": "세계",
+        "time": "1시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcVRMdG1yZXNZWG52Nnp2dkVRcUxCWDlSdFlEMlhpcnNmY0p5U09nVWsxMEpxbHNUakpmUFB1MldrNG44bzVPRlhKRTNjUzdSUWZ0NXRFRVdDWmpk?oc=5",
+        "views": 24807,
+        "pubDate": "Sat, 28 Nov 2026 23:50:00 GMT",
+        "trending": "down",
+        "trendPercent": 43,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcVRMdG1yZXNZWG52Nnp2dkVRcUxCWDlSdFlEMlhpcnNmY0p5U09nVWsxMEpxbHNUakpmUFB1MldrNG44bzVPRlhK…",
+        "keywords": [
+          "중국",
+          "샤먼",
+          "코앞",
+          "대만"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "추수감사절 강타한 이상기후… 美 전역 90만 가구 정전·항공편 3000편 차질",
+        "source": "Chosunbiz",
+        "category": "세계",
+        "time": "4시간 전",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWllBVGdNWkpvdXctdllBdl9Dck5HXy1Xc003Z0pWN05ZX2lVZGxhNTA2Z1RqVTlySVJISkFCUnUxcUYtU05KNmVvOXhpRUY0OC1SSHh0ak9CLTlURnFwaFVwTVlNOVVjYVM4dnpPSWRTSk1CRkl2d1JXa21UNmRfeVUzOW12M2FwNFdTZVBFdmFNbEUyRnJOMDJnSURJUdIBsgFBVV95cUxOUVUwbnFqMmpSZEw4V1FFZTMwUE0zQjhSUGZ5SEFvSVQ0dlYwT2x5M0FTalkzOFhDRHpucUc2MWgtOG1FMTRkc2M3OGwyX0ZpNjdhYWZvTWFOYUhDd3dfSDJLeV9rZWEzVUZWVWVsOWpRYVNhT1R6d2E5VDNEZjRKQVIzT3BPZU81aDd2Ui1wa0FXVi1IVHczU3d3SWQwOXY4dG1GOEd1ZUlEWDFqRVN4a0FB?oc=5",
+        "views": 20599,
+        "pubDate": "Sat, 28 Nov 2026 21:03:00 GMT",
+        "trending": "neutral",
+        "trendPercent": 27,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWllBVGdNWkpvdXctdllBdl9Dck5HXy1Xc003Z0pWN05ZX2lVZGxhNTA2Z1RqVTlySVJISkFCUnUxcUYtU05KNmVv…",
+        "keywords": [
+          "추수감사절",
+          "강타한",
+          "이상기후",
+          "전역"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "미 LA 인근 해상 규모 5.0 지진…비행기 재이륙 소동",
+        "source": "연합뉴스TV",
+        "category": "세계",
+        "time": "3시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOQmRFOHg0MURqcjRGa2hHdnNiMVV3MFdJS25IU0h2dVpER1pxd3M0d2ptc21odkV6TUdQX3dhQVNzWXhlZWhVaXlQcXJPcGUxMkV3MGxHVkdCak1GcXVkeF9vSVM3amc?oc=5",
+        "views": 16385,
+        "pubDate": "Sat, 28 Nov 2026 22:22:00 GMT",
+        "trending": "neutral",
+        "trendPercent": 14,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOQmRFOHg0MURqcjRGa2hHdnNiMVV3MFdJS25IU0h2dVpER1pxd3M0d2ptc21odkV6TUdQX3dhQVNzWXhlZWhVaXlQ…",
+        "keywords": [
+          "LA",
+          "인근",
+          "해상",
+          "규모"
+        ]
+      },
+      {
+        "rank": 8,
         "title": "젤렌스키, 푸틴 ‘친구’라 부른 트럼프에 “히틀러 친구라는 것과 같다”",
         "source": "한겨레",
         "category": "세계",
-        "time": "7시간 전",
+        "time": "12시간 전",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcF9LTGliSHVZYV9pSW9HVE96SVI5RHktVk8telItZVVCVktvSGQ1eV9td2RrcUd4YVE2Z2JpRXNsYUZpekR3by1HbDRsTGx5bTZ2Uk16b1NGWWh2VTZia01ZQmFuZjlrUGtzbFlJMTJyYlZSd2JhaHBUdk5nbFR1NnN3?oc=5",
-        "views": 30732,
+        "views": 13216,
         "pubDate": "Sat, 28 Nov 2026 12:56:00 GMT",
-        "trending": "up",
-        "trendPercent": 31,
+        "trending": "neutral",
+        "trendPercent": 13,
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQcF9LTGliSHVZYV9pSW9HVE96SVI5RHktVk8telItZVVCVktvSGQ1eV9td2RrcUd4YVE2Z2JpRXNsYUZpekR3by1H…",
         "keywords": [
           "젤렌스키",
@@ -444,54 +157,35 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "우크라, 러 정유시설 3곳 타격…에너지 수급 ’불안’",
-        "source": "연합뉴스TV",
+        "rank": 9,
+        "title": "미군, 이란 봉쇄 위반 시도 선박 무력화",
+        "source": "VOA 한국어 홈페이지",
         "category": "세계",
-        "time": "3시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45Qmh2bTFaYmxyd0FLQjNMVmw0NEd5bGxRaHJ5N2JWNTZ3eXhDdVFNTHE1cE1ldEM2cGEyYWNOUkNLamhKNV9lQXEwdWs5eFJRNTdZTEpiQU1lcWU3aWMwOFY5NjFrSUU?oc=5",
-        "views": 30363,
-        "pubDate": "Sat, 28 Nov 2026 17:09:00 GMT",
+        "time": "28시간 전",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZDE2dDBycDBJVXlJekZwbUFhcEYwUzlGRHQ3VGVnNnpkdFdIdGRzRkFnNENxX2RMV0V0NGNDRlFBSzV3bGdiODR4WnA5V29pWFNfREdXcEJhZktZNld4Y2Y3cnpGd1ZFbld1c09OS1PSAXNBVV95cUxOMEFSYjlVMkRad1RkSUE3dmRySk9RZU5NeG43ZDVPNlVyMk1BS0M2TjhMV3JjUEJZN3ZZcUpfM3E1Y3dZYlhpZENSbW5qaDVDNTdVVldMWUVlUkdsYXkweHRPSGRhbFp3c1d1LVhkSVc3a2hV?oc=5",
+        "views": 11395,
+        "pubDate": "Fri, 27 Nov 2026 20:31:48 GMT",
         "trending": "neutral",
-        "trendPercent": 34,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45Qmh2bTFaYmxyd0FLQjNMVmw0NEd5bGxRaHJ5N2JWNTZ3eXhDdVFNTHE1cE1ldEM2cGEyYWNOUkNLamhKNV9lQXEw…",
+        "trendPercent": 49,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZDE2dDBycDBJVXlJekZwbUFhcEYwUzlGRHQ3VGVnNnpkdFdIdGRzRkFnNENxX2RMV0V0NGNDRlFBSzV3bGdiODR4…",
         "keywords": [
-          "우크라",
-          "정유시설",
-          "3곳",
-          "타격"
+          "미군",
+          "이란",
+          "봉쇄",
+          "위반"
         ]
       },
       {
-        "rank": 5,
-        "title": "국정원, '김정은 추가 방중설'에 \"여러 동향 주시 중\"",
-        "source": "MBC 뉴스",
-        "category": "세계",
-        "time": "18시간 전",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WTXRuX2NWLWg5OFZ1RFpfYlpob3UwODhiN0tab1hXeEpLT0t3SVBENzgtQjlKTXJtY1A0WEJUdDA1ejcxVGRJUVdtRXRkYjdjUER2eThGbzdRamlNeU5oc3ZuZ1ZYSVVRQnlERkVGUzRsSHJGbU1jbtIBeEFVX3lxTE00TnlKak14LV8wRUlCWDNOdWM1dWZOYXZWcG9HRnhWMFluWDRzN0VNbE14cGE2T0pLeGEzV0U5UDVpZkRpd3RJbC1URGZWUjh5WVpGdnhvbk5QT2YxeTJQcW5HUk5aUDlPUEdaX0JPX3hvbVR0SG12MQ?oc=5",
-        "views": 25980,
-        "pubDate": "Sat, 28 Nov 2026 01:58:41 GMT",
-        "trending": "neutral",
-        "trendPercent": 21,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1WTXRuX2NWLWg5OFZ1RFpfYlpob3UwODhiN0tab1hXeEpLT0t3SVBENzgtQjlKTXJtY1A0WEJUdDA1ejcxVGRJUVdt…",
-        "keywords": [
-          "국정원",
-          "김정은",
-          "추가",
-          "방중설에"
-        ]
-      },
-      {
-        "rank": 6,
+        "rank": 10,
         "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
         "source": "경향신문",
         "category": "세계",
-        "time": "7시간 전",
+        "time": "12시간 전",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FTXljOWUzZW5OLTdKWlNWcTlnVWlaSVFsVWFSOVNuQUg0OVF3N2FlTnFLZzY5ZkIzMmY2NHdYSm5RM1ozQU5aWVJjM2RTWkJIeUdYcnJfdWh6d9IBX0FVX3lxTE83WVRPVDhMYjdmdV83c2xGQk1Dby1ZVDBrVk1ZMkxOdGFGaWx3UnRxTlJ3SGI5ckFSd212X1YxNy1HcVdHTEE2WjN3bW80VElRdGs0VDZRVmkzdnB4YXEw?oc=5",
-        "views": 20255,
+        "views": 12202,
         "pubDate": "Sat, 28 Nov 2026 12:33:00 GMT",
         "trending": "neutral",
-        "trendPercent": 48,
+        "trendPercent": 31,
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FTXljOWUzZW5OLTdKWlNWcTlnVWlaSVFsVWFSOVNuQUg0OVF3N2FlTnFLZzY5ZkIzMmY2NHdYSm5RM1ozQU5aWVJj…",
         "keywords": [
           "트럼프",
@@ -499,288 +193,59 @@
           "정부의",
           "석유"
         ]
-      },
-      {
-        "rank": 7,
-        "title": "젤렌스키 \"리비아 연안 러 선박 공격, 유럽국과 조율 안해\"",
-        "source": "연합뉴스",
-        "category": "세계",
-        "time": "10시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaVNEREN5bXNUOGR6SXUtQ2Q5aU1jejlMdDhaRXpRMm1hS3RyTWdXNjMxY0VNRkkwQUpnTDBQa282M0V3U2NSak1NeERqTlVYaGhSdDdSNEdxTHPSAWBBVV95cUxNNzVqeWVXd01VMktsclMwNGo2SF9qQ3NqVzVBcnBhdndVOEUxdVVyc1BGOXNyUWdCVTAwbVUwN2kybG1jeTRQcUNESnk4eF9sWG4yU282LVlWUUl6NU5OV2o?oc=5",
-        "views": 13328,
-        "pubDate": "Sat, 28 Nov 2026 09:52:31 GMT",
-        "trending": "neutral",
-        "trendPercent": 13,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaVNEREN5bXNUOGR6SXUtQ2Q5aU1jejlMdDhaRXpRMm1hS3RyTWdXNjMxY0VNRkkwQUpnTDBQa282M0V3U2NSak1N…",
-        "keywords": [
-          "젤렌스키",
-          "리비아",
-          "연안",
-          "선박"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "美 LA 인근 해상에 규모 5.0 지진…\"쓰나미 위험은 없어\"",
-        "source": "연합뉴스",
-        "category": "세계",
-        "time": "2시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6dS1Eb2xnZVUxWTZ0WUZPbXgxWmVOZlo3bWl1Y2hHMk1DOUJjM3B6enhsTnEyQjIzXzRuZVFyMjFIYndhdk5LX1NkWXhsSkZodUp1YVJJdEViY2vSAWBBVV95cUxQa3pwWFRab2pILWU3QjFKQjRVYTQyek5tcmZqUnZWN2JVWWZYUEZfWndaVktBLTVQdnZlNkxmMHkxOENnb3RfeHBrdnFHbjB1bzVqUS1uVm5oNnZ3TktfOE8?oc=5",
-        "views": 15223,
-        "pubDate": "Sat, 28 Nov 2026 18:22:16 GMT",
-        "trending": "down",
-        "trendPercent": 27,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6dS1Eb2xnZVUxWTZ0WUZPbXgxWmVOZlo3bWl1Y2hHMk1DOUJjM3B6enhsTnEyQjIzXzRuZVFyMjFIYndhdk5LX1Nk…",
-        "keywords": [
-          "LA",
-          "인근",
-          "해상에",
-          "규모"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "EU 정상들, 차기 예산·우크라 지원 놓고 12시간 넘는 마라톤 협상 벌였지만 결국 빈손",
-        "source": "뉴스핌",
-        "category": "세계",
-        "time": "27시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10NDFCdDVFUlg4M1VVZV93RVFSLVJ2ODVSdWt2LUdEcmdEanI5UWluNmdlVnpRaEtEcmlYWE5SQmRuVEpIWjVtc193aGpTWEMzdmNtSFBXVDN2bzdl?oc=5",
-        "views": 16476,
-        "pubDate": "Fri, 27 Nov 2026 17:06:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 45,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE10NDFCdDVFUlg4M1VVZV93RVFSLVJ2ODVSdWt2LUdEcmdEanI5UWluNmdlVnpRaEtEcmlYWE5SQmRuVEpIWjVtc193…",
-        "keywords": [
-          "EU",
-          "정상들",
-          "차기",
-          "예산"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "\"北 북창 공군기지에 노후 전투기\"…3년만에 운영재개 정황",
-        "source": "연합뉴스TV",
-        "category": "세계",
-        "time": "12시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03MGdQdjhwaG9jaF96XzlyUExiLWc2a1htZGVvc0lKVGo1d3hJR0VLaE5jcjg5ZlBPMEpmRmh3VjZ6LUpTZDRqbmtMSWNVOFFZd1ZxcHZDQnZ6UWY5MlF6OE0zbmduTGM?oc=5",
-        "views": 16349,
-        "pubDate": "Sat, 28 Nov 2026 07:43:00 GMT",
-        "trending": "down",
-        "trendPercent": 42,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03MGdQdjhwaG9jaF96XzlyUExiLWc2a1htZGVvc0lKVGo1d3hJR0VLaE5jcjg5ZlBPMEpmRmh3VjZ6LUpTZDRqbmtM…",
-        "keywords": [
-          "북창",
-          "공군기지에",
-          "노후",
-          "전투기"
-        ]
       }
     ],
-    "기술": [
+    "기술": [],
+    "문화": [
       {
         "rank": 1,
-        "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래",
-        "source": "한겨레",
-        "category": "기술",
-        "time": "7시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
-        "views": 94837,
-        "pubDate": "Sat, 28 Nov 2026 12:54:00 GMT",
+        "title": "'이범수와 이혼' 이윤진, 압구정 구축 아파트 이사..\"당근서 직매물로\" ('소다지니')",
+        "source": "조선일보",
+        "category": "문화",
+        "time": "1시간 전",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeU80WW1rWm8yQi1jWXg1cVZpYlBoZGdhQ21UQ3ZHd0oxdTNDVnVqZkhiMEtOb0NSWlZlVDZQUnozUkRUd1dQcFhqSU4xWkw1eVN2aTZVbW1fdFJRUVpmdW5RY3E4eFBqMHN4MUdtZGFmOExadXpfVThQRXBwZjB5TEh5OXFpZGQ3NmtSbXpnZw?oc=5",
+        "views": 94798,
+        "pubDate": "Sat, 28 Nov 2026 23:55:00 GMT",
         "trending": "up",
-        "trendPercent": 22,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGox…",
+        "trendPercent": 15,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPeU80WW1rWm8yQi1jWXg1cVZpYlBoZGdhQ21UQ3ZHd0oxdTNDVnVqZkhiMEtOb0NSWlZlVDZQUnozUkRUd1dQcFhq…",
         "keywords": [
-          "대다수에",
-          "공부의",
-          "종말",
-          "겁니다"
+          "이범수와",
+          "이혼",
+          "이윤진",
+          "압구정"
         ]
       },
       {
         "rank": 2,
-        "title": "젠슨 황 불륜녀, 무슨 짓을 한거야…중국 시설서 발견된 물건 '충격'",
-        "source": "네이트",
-        "category": "기술",
-        "time": "22시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02MDRwLUdSRDJjNTZMLUtOTTc1QklRWElYOUZROVIzT2xMdUpCeEZLdjJaTTl3OThtTlA2U2k3U2lUcFZCMWhwdDVmaDhqTm5taW9tdlRn?oc=5",
-        "views": 45243,
-        "pubDate": "Fri, 27 Nov 2026 22:26:00 GMT",
+        "title": "'굿파트너2' 장나라, 기막힌 반격 불구..시청률 8%대로 하락 [종합] - 머니투데이",
+        "source": "머니투데이",
+        "category": "문화",
+        "time": "1시간 전",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU3dSRUMwcks3X1RsRHptREJvcjZ2TjJBV3dnT0VVZHFOX2ZnTnMzWF9Nc0ZuSEdxMkNuZEVJVGdqdzRvUV9FYUFoV0N6c3VmMldidGVUVGNLU3F4Y2pEZlRaSEJlTkJhUjRWZEJ5dWd0enfSAXhBVV95cUxPVEE4bWd4TG9jZ1pWSzh6Q1BRMk5nY3B3eFJ0VlVIay1UUVUzZTVDV1podENOMXM0ZkdtTGdMMDV2VnFqdmp1c0xPbmIza2hwYlJ4TU1EWjE4emdJa05lMFBHOWNRZ0YzcWRlcTFBRnEzVEN0OFJjUGE?oc=5",
+        "views": 51022,
+        "pubDate": "Sun, 29 Nov 2026 00:05:34 GMT",
         "trending": "up",
-        "trendPercent": 45,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE02MDRwLUdSRDJjNTZMLUtOTTc1QklRWElYOUZROVIzT2xMdUpCeEZLdjJaTTl3OThtTlA2U2k3U2lUcFZCMWhwdDVmaDhqTm5t…",
+        "trendPercent": 32,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU3dSRUMwcks3X1RsRHptREJvcjZ2TjJBV3dnT0VVZHFOX2ZnTnMzWF9Nc0ZuSEdxMkNuZEVJVGdqdzRvUV9FYUFo…",
         "keywords": [
-          "젠슨",
-          "불륜녀",
-          "무슨",
-          "짓을"
+          "굿파트너2",
+          "장나라",
+          "기막힌",
+          "반격"
         ]
       },
       {
         "rank": 3,
-        "title": "해뜨는 ‘동해’가 AI 거점으로... GS, 아시아 최대 데이터센터 첫 삽",
-        "source": "조선일보",
-        "category": "기술",
-        "time": "14시간 전",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAzQVBWUW9hWFBLcXUySnl2d3NOYVdCUGJyU2w3bG5LdUJKMEsyVkxfdnRSOE9QVHU3TA?oc=5",
-        "views": 34482,
-        "pubDate": "Sat, 28 Nov 2026 05:52:23 GMT",
-        "trending": "up",
-        "trendPercent": 47,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAz…",
-        "keywords": [
-          "해뜨는",
-          "동해가",
-          "AI",
-          "거점으로"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "한국 제조업 ‘로봇 밀도’ 세계 1위…세계 평균 7배 [데이터로 보는 세상]",
-        "source": "매일경제",
-        "category": "기술",
-        "time": "36시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybTVRQ04wU3R3QzVYODJIa19Hc0M2UjdKQmRmRkZvQ2hmdlUzNThnNHlRbjY3NFZiUGR3LVhtTldvMGdtTU1OU1drMXFWTFJJMjlDbkZn?oc=5",
-        "views": 22616,
-        "pubDate": "Fri, 27 Nov 2026 07:45:43 GMT",
-        "trending": "neutral",
-        "trendPercent": 38,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybTVRQ04wU3R3QzVYODJIa19Hc0M2UjdKQmRmRkZvQ2hmdlUzNThnNHlRbjY3NFZiUGR3LVhtTldvMGdtTU1OU1drMXFWTFJJ…",
-        "keywords": [
-          "한국",
-          "제조업",
-          "로봇",
-          "밀도"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "“진짜같은 가상세계”… 출시 첫날 매출 5조원, 직장선 ‘GTA 휴가’",
-        "source": "동아일보",
-        "category": "기술",
-        "time": "27시간 전",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdjJ0S2pNQTBLcEkwMzF2blA5TmYyZ08tT0RnZ1BzdFNfcTVwYUVKOTNVM2lYeFJKUGJGQjZBc2dBSE02YTBZU3BDZE5IdEMtd1p4UUh5aFNTSTJOdDdhQWlwekg3RW1xNi1fR0ZsYnMwaDBvM2fSAWZBVV95cUxOVk9UTDVwYUtocWdhQi1OQUF5ZnIyTzFIaXBrWjRsR2hLVEdLcVZUUmh2TkVPVW1fTVpGSU5STW1XNjFsTHNuU2hrdFdTYTRxY1MtOWxueE9Sd29iaUpZMF9qenJYcVE?oc=5",
-        "views": 20993,
-        "pubDate": "Fri, 27 Nov 2026 16:40:00 GMT",
-        "trending": "down",
-        "trendPercent": 23,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdjJ0S2pNQTBLcEkwMzF2blA5TmYyZ08tT0RnZ1BzdFNfcTVwYUVKOTNVM2lYeFJKUGJGQjZBc2dBSE02YTBZU3BDZE5IdEMt…",
-        "keywords": [
-          "진짜같은",
-          "가상세계",
-          "출시",
-          "첫날"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "[르포] 2600만원 車도 도심 자율주행은 기본… ‘더 똑똑한 전기차’ 격전장 된 광저우",
-        "source": "Chosunbiz",
-        "category": "기술",
-        "time": "13시간 전",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03clpweGJyZ0NsWWk5RkpBamJ4ZVV2djdTWFU3VW9BMThyQ2dsVmV1U2dmSWF2VnlkNnJEbkhwNWh5NC15Xy1wckpXWk9PVWEtWTAxUVNsRG5UYVRRc1VuTzlYUHhOQ1hRb0FjN0dIUHE5R0tGTmNidHZwbmpQYTjSAZMBQVVfeXFMTW0xa2NxeGR0dGFSQnE3Z2dGNE1INkswNF9LeGdyWkJlc1FuSVhaemNKOHljMnNMZUlKRHBUcmZDS0hCR2E0YUFCcWJMNzFtLVh3OUpLQlZtMkFVNnRocHAwR3NCS1dMa0x6WEU4T3JKUnRHbGJ5ZHUzM0FTWjlFN0MxVXRucUlST3h2d01hUG9VTUU0?oc=5",
-        "views": 21202,
-        "pubDate": "Sat, 28 Nov 2026 06:52:00 GMT",
-        "trending": "down",
-        "trendPercent": 27,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE03clpweGJyZ0NsWWk5RkpBamJ4ZVV2djdTWFU3VW9BMThyQ2dsVmV1U2dmSWF2VnlkNnJEbkhwNWh5NC15Xy1wckpXWk9PVWEt…",
-        "keywords": [
-          "르포",
-          "2600만원",
-          "도심",
-          "자율주행은"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "12만원에 사서 70만원에 팔았다⋯ 용산 ‘칩테크’ 열풍",
-        "source": "국민일보",
-        "category": "기술",
-        "time": "24시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ZEN0ZDg5NXpTaU9LV09SNUtRb0pfMkhWV2E0b1NJWXpYc0JvU3FIMHpiUnNGd21lclRZcmltTHpkdS1sV3dhbTJYMXRQUUdEdUl5a1c3Y2Y?oc=5",
-        "views": 16424,
-        "pubDate": "Fri, 27 Nov 2026 20:22:00 GMT",
-        "trending": "down",
-        "trendPercent": 9,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ZEN0ZDg5NXpTaU9LV09SNUtRb0pfMkhWV2E0b1NJWXpYc0JvU3FIMHpiUnNGd21lclRZcmltTHpkdS1sV3dhbTJYMXRQUUdE…",
-        "keywords": [
-          "12만원에",
-          "사서",
-          "70만원에",
-          "팔았다"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "“미쳤다, 젠슨 황 복귀 알고 4천억 콜옵션 수익 ”…SNS 글 진위 논란",
-        "source": "한겨레",
-        "category": "기술",
-        "time": "28시간 전",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCdXYxTjF0U19LUXU0WEpLaEh1VUFZQXlZczZkcExxbng5V1pweEs3VDdxS1k3dkx4Ynhha21OTklnSkdOQ2o0WnZYSkNvck5tdnRFNzYxMVZsM0ZEYlhXc3U4RDR4bzM2MVRmRjh5QQ?oc=5",
-        "views": 14271,
-        "pubDate": "Fri, 27 Nov 2026 16:11:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 5,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBCdXYxTjF0U19LUXU0WEpLaEh1VUFZQXlZczZkcExxbng5V1pweEs3VDdxS1k3dkx4Ynhha21OTklnSkdOQ2o0WnZYSkNvck5t…",
-        "keywords": [
-          "미쳤다",
-          "젠슨",
-          "복귀",
-          "알고"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "3주간 스마트폰 없이 지냈더니 기적이 일어났다?",
-        "source": "조선일보",
-        "category": "기술",
-        "time": "23시간 전",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdS1YY1I5eFVObF9Ba19QTS03cllJVGxOQUlZNndtZ2pPYThCWTU0bzlfWjNGZ2VyMXNvXzFTV3NaNXc0a2dmaktJNExSMjBHY1c0enN0dXh1WkpaZDJ2MUFtWlZNX0RDMnBuQm1HOGZ5QnNqNHhuajVhYW0wa2hoYUxac3Q?oc=5",
-        "views": 15226,
-        "pubDate": "Fri, 27 Nov 2026 20:45:01 GMT",
-        "trending": "neutral",
-        "trendPercent": 41,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOdS1YY1I5eFVObF9Ba19QTS03cllJVGxOQUlZNndtZ2pPYThCWTU0bzlfWjNGZ2VyMXNvXzFTV3NaNXc0a2dmaktJNExSMjBH…",
-        "keywords": [
-          "3주간",
-          "스마트폰",
-          "없이",
-          "지냈더니"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "마법의 문장 ‘취재가 시작되자’…저도 겪었습니다",
-        "source": "KBS 뉴스",
-        "category": "기술",
-        "time": "21시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DX2xkbVBDaWJIRGFSLU8zOGNGZV83Yzk5ZkZ0Qzl6UkVibHN1TkdHeVBVY1RtSk9SS1YyN0RHNUhLVVBCNXBPS25pa0tiSHIydXFYTzVKY01QaGs?oc=5",
-        "views": 13428,
-        "pubDate": "Fri, 27 Nov 2026 23:12:49 GMT",
-        "trending": "neutral",
-        "trendPercent": 44,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DX2xkbVBDaWJIRGFSLU8zOGNGZV83Yzk5ZkZ0Qzl6UkVibHN1TkdHeVBVY1RtSk9SS1YyN0RHNUhLVVBCNXBPS25pa0tiSHIy…",
-        "keywords": [
-          "마법의",
-          "문장",
-          "취재가",
-          "시작되자"
-        ]
-      }
-    ],
-    "문화": [
-      {
-        "rank": 1,
         "title": "제68회 대학문학상 단편소설 부문 가작 수상 소감",
         "source": "대학신문",
         "category": "문화",
-        "time": "3시간 전",
+        "time": "9시간 전",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMMjBGMmNubDlGaHJjLVB0blBsMGdzUlUwdDdadzVCeU9VVVJBZElUQUdZa1Q2UXZKRUMxbV9HWTNRZnpMSW45ZXZ2bUpsSm51UC12UGpLNE1LWjh1cEpidkhGeDNXTzDSAWtBVV95cUxPZl9jM1Y0ZGoybXVsRHNQbFB6VGxVVEJsdjNNc19oNlRJc3B6TWlDc094MGZiOTBveC04SkF3Q08xMTdyYnJoaWxhVXZaNDk3bVpBSTZ2NlF0UEd0cU5rb3QwOFAzbHc3Z2ZkRQ?oc=5",
-        "views": 90788,
+        "views": 37868,
         "pubDate": "Sat, 28 Nov 2026 16:30:18 GMT",
         "trending": "up",
-        "trendPercent": 11,
+        "trendPercent": 19,
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMMjBGMmNubDlGaHJjLVB0blBsMGdzUlUwdDdadzVCeU9VVVJBZElUQUdZa1Q2UXZKRUMxbV9HWTNRZnpMSW45ZXZ2…",
         "keywords": [
           "제68회",
@@ -790,16 +255,16 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 4,
         "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
         "source": "스포츠경향",
         "category": "문화",
-        "time": "6시간 전",
+        "time": "11시간 전",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESnhCOHB3RmFFT2pDd2hLYkdkQ2NqclBXLTBkeDJXLS1sTEh3UUdOZk5ZT2pSTmF2MVJDUzdPVmd3VDJUd0pfeHhrS0NIdzRYcy15cmVPRUFESnFPRmfSAWNBVV95cUxQQ1cwc24yQjAyczVYR09uQkM2cTlwcGZmNG9NQTlDRk0tc2R3TXNKYU5qQ2FpU0tydWpZUHJsbGNacjJyS0Iwdm9FdTFsTTM3azNvN1FSb2JUMk1EMTJfZ1B6V00?oc=5",
-        "views": 49816,
+        "views": 24254,
         "pubDate": "Sat, 28 Nov 2026 14:10:00 GMT",
-        "trending": "up",
-        "trendPercent": 37,
+        "trending": "neutral",
+        "trendPercent": 16,
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESnhCOHB3RmFFT2pDd2hLYkdkQ2NqclBXLTBkeDJXLS1sTEh3UUdOZk5ZT2pSTmF2MVJDUzdPVmd3VDJUd0pfeHhr…",
         "keywords": [
           "사랑이",
@@ -809,54 +274,54 @@
         ]
       },
       {
-        "rank": 3,
-        "title": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"[동치미]",
-        "source": "스타뉴스",
-        "category": "문화",
-        "time": "4시간 전",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBXzdhb243Yng1aUVLR3l1WnNybmJHeGJ0MFp1dVlHT2diN1N1NTVvekI5R1NkRFByeVpNc0dkS0FxMm5mWHZ0Nnd1cEVyTy1aRFg3S3ZQSkN4QnozMTV6cVZKblczUWwxVUZRcjZjbTg2NVk?oc=5",
-        "views": 32955,
-        "pubDate": "Sat, 28 Nov 2026 15:41:46 GMT",
-        "trending": "up",
-        "trendPercent": 16,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBBXzdhb243Yng1aUVLR3l1WnNybmJHeGJ0MFp1dVlHT2diN1N1NTVvekI5R1NkRFByeVpNc0dkS0FxMm5mWHZ0Nnd1…",
-        "keywords": [
-          "윤기원",
-          "11살",
-          "연하",
-          "아내와"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "효연, 효리수 활동에 입 열었다 \"두 배우에 맞추기 까다로워..\"(전참시)",
-        "source": "조선일보",
-        "category": "문화",
-        "time": "5시간 전",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkZicHlyR3ZZck5GVDBDYU1zVTJMdHVNT3NNRzNoWEg5NEp5T3RPWm9RZ1o2dk5OTTBDY0VZVEhOWndrWWUxYnY4TE4wRGJBazFTRzAtMWU1c3RYSFMweUE5RndlS3c4cFlBcnoyWWs3VGhZWFVOQmhjRkl6Qmh2X2dQdC1kRE96UXQ5bWVnZw?oc=5",
-        "views": 29497,
-        "pubDate": "Sat, 28 Nov 2026 14:59:00 GMT",
-        "trending": "down",
-        "trendPercent": 13,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkZicHlyR3ZZck5GVDBDYU1zVTJMdHVNT3NNRzNoWEg5NEp5T3RPWm9RZ1o2dk5OTTBDY0VZVEhOWndrWWUxYnY4TE4wRGJB…",
-        "keywords": [
-          "효연",
-          "효리수",
-          "활동에",
-          "열었다"
-        ]
-      },
-      {
         "rank": 5,
+        "title": "[오늘의 운세] 2026년 11월 29일 오행별 행운의 컬러",
+        "source": "한국경제",
+        "category": "문화",
+        "time": "10시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90V09aOEZsR3VwSTM5RHliQzBNVVNZaUw0V2dfSDg3LVVZOHF2ekVpUkF4OUFaM01STWZNU1puUkRUVXo2NkJVUGhrOWxRWmJCVUZMYndpM1Z1QQ?oc=5",
+        "views": 20486,
+        "pubDate": "Sat, 28 Nov 2026 15:00:05 GMT",
+        "trending": "neutral",
+        "trendPercent": 27,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE90V09aOEZsR3VwSTM5RHliQzBNVVNZaUw0V2dfSDg3LVVZOHF2ekVpUkF4OUFaM01STWZNU1puUkRUVXo2NkJVUGhr…",
+        "keywords": [
+          "오늘의",
+          "운세",
+          "2026년",
+          "11월"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'",
+        "source": "연합뉴스",
+        "category": "문화",
+        "time": "1시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZlhyVkVVUGNja1lpb1VNR2hXX1plSHNtX21sb1NWMVhGUkdiWk9mdFVDM01fWEdhcElSZnZXWFRlUkN4Yml4akI0S2VEUXNIYTdXX2lvQVlfNVXSAWBBVV95cUxOYkVVb0tRU0o5X0JzREJyeGkzVV9pNzVyWm5Ga0VQTnFWVWRzZHMyekdXMXgyTmtCTXRxd2ZydUhIamJXTldEejNnVFdNcms0cVdRejE3YVhxYUl6dVI1REk?oc=5",
+        "views": 19969,
+        "pubDate": "Sat, 28 Nov 2026 23:37:45 GMT",
+        "trending": "down",
+        "trendPercent": 14,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZlhyVkVVUGNja1lpb1VNR2hXX1plSHNtX21sb1NWMVhGUkdiWk9mdFVDM01fWEdhcElSZnZXWFRlUkN4Yml4akI0…",
+        "keywords": [
+          "궁전은",
+          "유럽",
+          "대사는",
+          "한국어"
+        ]
+      },
+      {
+        "rank": 7,
         "title": "정준하, 국가대표 전통주 소믈리에 자격증 획득 “1년에 단 6명만 취득” (아는 형님)",
         "source": "iMBC 연예",
         "category": "문화",
-        "time": "8시간 전",
+        "time": "13시간 전",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tQ1BHNjJ5R1JUcng4Z29MTm9yUlJYclRhVHo2dWtJdTVmeldyTnRYVFRkbUpwSndRQVJYd1lZcGtNREpzVng5cFpRdDBVWnY2S2dxc3BJam9RRFVySjBzVQ?oc=5",
-        "views": 21072,
+        "views": 18977,
         "pubDate": "Sat, 28 Nov 2026 11:55:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 24,
+        "trending": "down",
+        "trendPercent": 14,
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tQ1BHNjJ5R1JUcng4Z29MTm9yUlJYclRhVHo2dWtJdTVmeldyTnRYVFRkbUpwSndRQVJYd1lZcGtNREpzVng5cFpR…",
         "keywords": [
           "정준하",
@@ -866,303 +331,76 @@
         ]
       },
       {
-        "rank": 6,
-        "title": "[주간 운세] 2026년 11월 29일 - 12월 5일(음력 10월 21일~10월 27일·띠별/생년월일 운세)",
-        "source": "중부일보",
-        "category": "문화",
-        "time": "5시간 전",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OamJqTm1SYzE4NUhSRUZMMlNOay1mQmt2VnM3TVd0NU9GbVFXMFlFcC12TG5hbzlna1lNS2lJMk9ETUEza3Rsa3J4TG03dnZWTDVMUWhvcXpodEowVjFvem5UdHBubC1tT1RDdWd3?oc=5",
-        "views": 19400,
-        "pubDate": "Sat, 28 Nov 2026 15:00:00 GMT",
-        "trending": "down",
-        "trendPercent": 26,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9OamJqTm1SYzE4NUhSRUZMMlNOay1mQmt2VnM3TVd0NU9GbVFXMFlFcC12TG5hbzlna1lNS2lJMk9ETUEza3Rsa3J4…",
-        "keywords": [
-          "주간",
-          "운세",
-          "2026년",
-          "11월"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "'불후' 클릭비 \"립싱크 시대에 데뷔…노래보다 춤·표정 연습\"",
-        "source": "뉴스1",
-        "category": "문화",
-        "time": "14시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vR0xPRUZrbFdhREx5aE1JdkZ3ZEd3U2Q2bXZ6VE1ibzNxc0JEc2U0cFRKOW9oVEw2NGpuenA0cjRBZGJ1UUh5OEctRkFqV0t2RU12MVpXVTBvZVpMdldYdw?oc=5",
-        "views": 17696,
-        "pubDate": "Sat, 28 Nov 2026 06:06:19 GMT",
-        "trending": "down",
-        "trendPercent": 29,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vR0xPRUZrbFdhREx5aE1JdkZ3ZEd3U2Q2bXZ6VE1ibzNxc0JEc2U0cFRKOW9oVEw2NGpuenA0cjRBZGJ1UUh5OEct…",
-        "keywords": [
-          "불후",
-          "클릭비",
-          "립싱크",
-          "시대에"
-        ]
-      },
-      {
         "rank": 8,
-        "title": "고경표·낸시랭…11월, 잇단 음주운전 논란으로 \"얼룩\"",
-        "source": "스포츠월드",
-        "category": "문화",
-        "time": "38시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZWI5YUx3T3RwUTRjb0R3WnBOcW1lT0RJRkhWMHZJc3ZrWkVQMnFPdGFEd2ZNbnkwQm5Sb1RrZlRyZWdNVlJxenJLVjZHS2dPZlA3dVpZakhfanV1M08tYlF3?oc=5",
-        "views": 12956,
-        "pubDate": "Fri, 27 Nov 2026 05:50:47 GMT",
-        "trending": "down",
-        "trendPercent": 30,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZWI5YUx3T3RwUTRjb0R3WnBOcW1lT0RJRkhWMHZJc3ZrWkVQMnFPdGFEd2ZNbnkwQm5Sb1RrZlRyZWdNVlJxenJL…",
-        "keywords": [
-          "고경표",
-          "낸시랭",
-          "11월",
-          "잇단"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "디즈니+ 역대 최다 시청 ‘재혼황후’ 신민아 “국가마다 걸린 홍보 현수막 신기”",
-        "source": "미주중앙일보",
-        "category": "문화",
-        "time": "18시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVlNUbllmUWZjNVZaNk5xZWZFTXI5V1E2RERzRDRUZFYyYU5EcUdXNFJqdkZpcjgxNFI5MFFaRFB0TEFQWkJBcVhpOGM2VmRPX0NpS01DWXZBWHZyZ2ZnNENn?oc=5",
-        "views": 10569,
-        "pubDate": "Sat, 28 Nov 2026 02:00:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 45,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEVlNUbllmUWZjNVZaNk5xZWZFTXI5V1E2RERzRDRUZFYyYU5EcUdXNFJqdkZpcjgxNFI5MFFaRFB0TEFQWkJBcVhp…",
-        "keywords": [
-          "디즈니",
-          "역대",
-          "최다",
-          "시청"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "‘100일의 거짓말’ 송지효, 비운의 희생양 아닌 독립투사였다… 끝까지 빛난 구국단원 정신",
-        "source": "스포츠경향",
-        "category": "문화",
-        "time": "4시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1M3hhTkxFWnh1T1dHY3E3R3k5UlNDdjhtN3k2UHFLNFZtMkxjcjFBdU5lbmlON1kzX0JmalhHOVJubG16c04ycjJTai10c0RyVG02NFRvZ1FCeHdXZnfSAWNBVV95cUxQYjRvUDVQUTlyWmpvZnRaMW1Wc09nWXNyVGt6eXBJSnQ0c1RUZlhyY3Z3SWNna1htWHV5emYzZ3VrVDJjWFJQN0oyRnJxM3B3TlFpdVA0TnZVRjdnRUNnQ3I3ZG8?oc=5",
-        "views": 10652,
-        "pubDate": "Sat, 28 Nov 2026 15:44:00 GMT",
-        "trending": "down",
-        "trendPercent": 26,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1M3hhTkxFWnh1T1dHY3E3R3k5UlNDdjhtN3k2UHFLNFZtMkxjcjFBdU5lbmlON1kzX0JmalhHOVJubG16c04ycjJT…",
-        "keywords": [
-          "100일의",
-          "거짓말",
-          "송지효",
-          "비운의"
-        ]
-      }
-    ],
-    "스포츠": [
-      {
-        "rank": 1,
-        "title": "‘손정범이 해냈다’ 대전 대파…FC서울, 10년 만에 K리그 정상",
-        "source": "JTBC",
-        "category": "스포츠",
-        "time": "8시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZkZKM0dXcWpHVUg4M01OckliOXRQMGJIWWd0N29XejFacURDMGEtYTBWck9XZ0xWakhqNm5lRzdWNlFQYUZfanFQMlNXTVRBOThucQ?oc=5",
-        "views": 94541,
-        "pubDate": "Sat, 28 Nov 2026 12:23:00 GMT",
-        "trending": "up",
-        "trendPercent": 6,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZkZKM0dXcWpHVUg4M01OckliOXRQMGJIWWd0N29XejFacURDMGEtYTBWck9XZ0xWakhqNm5lRzdWNlFQYUZfanFQ…",
-        "keywords": [
-          "손정범이",
-          "해냈다",
-          "대전",
-          "대파"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "'29점 차 대승→16점 차 완패' 국보 센터 한 명 돌아왔을 뿐인데... 박정은 감독 \"수비 균열이 자꾸 일어난다\" [부산 현장] - 머니투데이",
-        "source": "머니투데이",
-        "category": "스포츠",
-        "time": "11시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rREM3bnZraXIySU9La2lVWm9wQlI4WUpZdWNRVTNmMFJ4Ni10TjZlcWNKNUxGUjAzc1FBMVZpRU5iQm9odkFUUGFZclJsNWJOUlRnUV92d3lDWDRDaWs1Z2FqTktxNUFFYVHSAW9BVV95cUxPQ2R0VF9KU2ZCd1JudmJkeGlfd1BBaHRrbjRtMnBNZTk0bklDb2Qwb0ZQNWFQVkxLU1ZTeGd4V2tnWDBCYTh5ci1ZSkNxUTgzWXVHWFFTckVkN1Q4Q3duTmt2NlZkY0p1RDRQcWRYU1k?oc=5",
-        "views": 46856,
-        "pubDate": "Sat, 28 Nov 2026 08:31:00 GMT",
-        "trending": "up",
-        "trendPercent": 48,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5rREM3bnZraXIySU9La2lVWm9wQlI4WUpZdWNRVTNmMFJ4Ni10TjZlcWNKNUxGUjAzc1FBMVZpRU5iQm9odkFUUGFZ…",
-        "keywords": [
-          "29점",
-          "대승16점",
-          "완패",
-          "국보"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "시청자 의견",
-        "source": "YTN",
-        "category": "스포츠",
-        "time": "13시간 전",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUwyMDVPOHhfaHpJemVxS1I0bDYyOE51MWtCV1JsdVRGLWNCYl9Kd2huUEZqMVZEdGNhUWJTSGZJWXBsUGJ3Mm9SRVh3UFRlQ1ZlSXFlVkw5YnhYNXU2OW96SEJVVGF4TEwwemNyendUZVVuX3pKcW9jSQ?oc=5",
-        "views": 34048,
-        "pubDate": "Sat, 28 Nov 2026 07:26:00 GMT",
-        "trending": "up",
-        "trendPercent": 29,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUwyMDVPOHhfaHpJemVxS1I0bDYyOE51MWtCV1JsdVRGLWNCYl9Kd2huUEZqMVZEdGNhUWJTSGZJWXBsUGJ3Mm9S…",
-        "keywords": [
-          "시청자",
-          "의견"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "GS칼텍스, 인천 흥국생명 3대 0 꺾고 5연승…선두 탈환 실바 30점",
-        "source": "중부매일",
-        "category": "스포츠",
-        "time": "15시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cGdmRVV3LUtjVXkydGZNay1BNzlfeWtYcWRqWW9YWm1NN3ViR0EzT0M3bm5ubHVHcjBsWDVJRVZ1X0FNekpfY0ZnRjdVdEpjVlNWcWdKNWV6SmRKSEhqM2ZQWDRhZHJoV0HSAW5BVV95cUxOXy1JUTBqQVhKNWFYalZPeDJXc3I5ZXR0RlNrUU1NOWV4VUplMGhubHVsZzdGYzdqYTdSY1ZwUnJuNU1vR1JCc2N1VldDRk8wVlI1OHd3SENIS2lkaGxnX293elVJbzNLUW44V2luQQ?oc=5",
-        "views": 23303,
-        "pubDate": "Sat, 28 Nov 2026 04:49:21 GMT",
-        "trending": "down",
-        "trendPercent": 49,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cGdmRVV3LUtjVXkydGZNay1BNzlfeWtYcWRqWW9YWm1NN3ViR0EzT0M3bm5ubHVHcjBsWDVJRVZ1X0FNekpfY0Zn…",
-        "keywords": [
-          "GS칼텍스",
-          "인천",
-          "흥국생명",
-          "3대"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "신지아 첫 금, 유영 동메달…피겨 그랑프리 시상대 나란히 올랐다",
-        "source": "중앙일보",
-        "category": "스포츠",
-        "time": "10시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FdndlTm9vajRxXzk5QUpWVXY2Nld6T2NCZmlNWlI3aENHNV91RjFSaFprWEpWUjYwVlRNSEJnQi1iZHBRRmtMa05KQ0tTdnFVTUg4Tzl3?oc=5",
-        "views": 23465,
-        "pubDate": "Sat, 28 Nov 2026 10:11:37 GMT",
-        "trending": "neutral",
-        "trendPercent": 21,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FdndlTm9vajRxXzk5QUpWVXY2Nld6T2NCZmlNWlI3aENHNV91RjFSaFprWEpWUjYwVlRNSEJnQi1iZHBRRmtMa05K…",
-        "keywords": [
-          "신지아",
-          "유영",
-          "동메달",
-          "피겨"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "FIFA 실사단, 유승민 대한체육회장과 접견…축구협회장 선거 등 논의",
-        "source": "연합뉴스TV",
-        "category": "스포츠",
-        "time": "16시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNY25RYmRDQ21HdFBmWUtkellvaTI3X0JZZDc0czBEcThEaHRfUjRhTjNFVlE1OGVkRG1TN0NHVWRWVGlPT1o1R1RhTlZhYkVxWUY5Q0pWLWMwV25GN1VYZHFGWmpkQk0?oc=5",
-        "views": 17481,
-        "pubDate": "Sat, 28 Nov 2026 03:45:00 GMT",
-        "trending": "down",
-        "trendPercent": 7,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNY25RYmRDQ21HdFBmWUtkellvaTI3X0JZZDc0czBEcThEaHRfUjRhTjNFVlE1OGVkRG1TN0NHVWRWVGlPT1o1R1Rh…",
-        "keywords": [
-          "FIFA",
-          "실사단",
-          "유승민",
-          "대한체육회장과"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "3전 전승 한국, 3위 턱걸이 일본과 U-17 월드컵축구 32강 한일전",
-        "source": "연합뉴스",
-        "category": "스포츠",
-        "time": "18시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRzFOcDAzdkQwUXFBbXFmTGNlUjJodEJmZFZyZExZVlNhNDRGMUJleTFQWElOak5ER28tTnREMHBVNGVZNXZPYm8ybnlFRWV1b0tQcnhGdGtQYXPSAWBBVV95cUxNRDF6cWhIUVJlWE9fRWk1bDNENXQ2b1ZUa0ZZYkU1XzdoR2hXTlhQaWZycHRlRlV4RVAwVmFlRlN2U1FscXQ0NXdLa252NnVtUEVNb19vNjFzdG9WQ1luMUw?oc=5",
-        "views": 20153,
-        "pubDate": "Sat, 28 Nov 2026 01:57:52 GMT",
-        "trending": "neutral",
-        "trendPercent": 28,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRzFOcDAzdkQwUXFBbXFmTGNlUjJodEJmZFZyZExZVlNhNDRGMUJleTFQWElOak5ER28tTnREMHBVNGVZNXZPYm8ybnlFRWV1…",
-        "keywords": [
-          "3전",
-          "전승",
-          "한국",
-          "3위"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "'충격적 나비 효과' 김하성 영입 이 정도였나, 현금 트레이드한 선수를 치웠다",
+        "title": "클릭비 오종혁, 셀프 디스..\"립싱크 시대 데뷔, 춤·표정 위주로 연습\"(불후)",
         "source": "조선일보",
-        "category": "스포츠",
-        "time": "3시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFNQZGRqWGo1UHpqZDNJMC1iNXJFU3ZPZnJ5dzlrR2R5REo0azNHVGYyak9xNjZYMHBLaFc4aXVyYTRsTkVNa2xFUS1nLUZJd0lvQng3dDR4dmNvdjdNYzNvcmhTM3BhR1hJNkVSSUIxTFJhdVpOSnJEMFN1c0lfc2xCUV9hODBDNjlj?oc=5",
-        "views": 15970,
-        "pubDate": "Sat, 28 Nov 2026 17:18:00 GMT",
-        "trending": "down",
-        "trendPercent": 6,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFNQZGRqWGo1UHpqZDNJMC1iNXJFU3ZPZnJ5dzlrR2R5REo0azNHVGYyak9xNjZYMHBLaFc4aXVyYTRsTkVNa2xF…",
+        "category": "문화",
+        "time": "17시간 전",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUFXeUp0Y3BlVVA1bS12UC1nQ19vbldqWTAxaVJrWWJfQWVHVk1tWFpfSl9YaHBNWkFVaTlpcWloMTJzZ3lCWVpOcUZqNE8wT0Yxejd0dUR5MVFrWmdwbEd5UURpVnVmLUdaOEJ3VXpCcng3THFkNVNibEdMSnVZRktLXzlDRGprYURCRFNLWQ?oc=5",
+        "views": 18890,
+        "pubDate": "Sat, 28 Nov 2026 08:22:44 GMT",
+        "trending": "neutral",
+        "trendPercent": 41,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUFXeUp0Y3BlVVA1bS12UC1nQ19vbldqWTAxaVJrWWJfQWVHVk1tWFpfSl9YaHBNWkFVaTlpcWloMTJzZ3lCWVpO…",
         "keywords": [
-          "충격적",
-          "나비",
-          "효과",
-          "김하성"
+          "클릭비",
+          "오종혁",
+          "셀프",
+          "디스립싱크"
         ]
       },
       {
         "rank": 9,
-        "title": "[바둑] 와일드카드로 농심배 참가 변상일, 中 투샤오위에 불계승",
-        "source": "뉴스핌",
-        "category": "스포츠",
-        "time": "11시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOTdpMnk1Q1E0THR2azVZazFTX3o3TUJMSmlhNjA5Zkx3aWtxcW42Ykg3TlRnWjVCeWx3ajAtQWh4bU1XcWJ0b09zN3NKVWhkNVZEWFUwQkkyNlEy?oc=5",
-        "views": 17651,
-        "pubDate": "Sat, 28 Nov 2026 09:03:00 GMT",
+        "title": "'살림남' 은가은, 母 연락 두절에 김해行..\"딸 뺏긴 기분\" 눈물 [종합] - 머니투데이",
+        "source": "머니투데이",
+        "category": "문화",
+        "time": "2시간 전",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LaVQ0QmgydXc2VW1XTG14aFgwMnVlWVJwajhieXRnWTAzYU5vVV9GNkJSQnBteUE5OEFTY1NIaGJFWlNnVnNhX1VVNW1GR3ZXSi1UMXJEQlpnc3VLazZQU1JrbWd0bExFV25fTUlOZS1XZ0nSAXhBVV95cUxPbktUZlFqRGEybWdlVzZlMGd6TkY4ZzZmZUdNRUFBWWRsREJBTDllRkMwR2RHSVNkNU41ekpIYnVyNG9nRzlIY0Y3WFQwdDRFYVotdzF4VXdoNTZFYnNkZHpYN2djbXlfTkRYRFlpOVdHSTJXaFhMQ1o?oc=5",
+        "views": 19795,
+        "pubDate": "Sat, 28 Nov 2026 23:31:06 GMT",
         "trending": "down",
-        "trendPercent": 43,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOTdpMnk1Q1E0THR2azVZazFTX3o3TUJMSmlhNjA5Zkx3aWtxcW42Ykg3TlRnWjVCeWx3ajAtQWh4bU1XcWJ0b09z…",
+        "trendPercent": 42,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9LaVQ0QmgydXc2VW1XTG14aFgwMnVlWVJwajhieXRnWTAzYU5vVV9GNkJSQnBteUE5OEFTY1NIaGJFWlNnVnNhX1VV…",
         "keywords": [
-          "바둑",
-          "와일드카드로",
-          "농심배",
-          "참가"
+          "살림남",
+          "은가은",
+          "연락",
+          "두절에"
         ]
       },
       {
         "rank": 10,
-        "title": "최민정, 쇼트트랙 월드투어 여자 1000ｍ 4개 대회 연속 우승",
-        "source": "경향신문",
-        "category": "스포츠",
-        "time": "11시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBld2NxZlNURW9iZi1tVGU0dFNzLUZPck40bk1Oa28xeUV1LWhGVnVpVnVGeVFwTVE0dEhseUFKeDBaRFdVWTl4U2JGQXVxZ20zS3hKcVNzM295Z9IBX0FVX3lxTE5iUWNwNjZhNnFsdldMY1BCZDJsZ0l2Zktwb3Zqb1lwZlFvdUlNRnhzcHlxRDlScWNzcENVdm1ydmVpS2hadU1RWjRkN2N6Vmk4eXR3Q3dvR0JNaVFfLWtZ?oc=5",
-        "views": 14955,
-        "pubDate": "Sat, 28 Nov 2026 08:46:00 GMT",
+        "title": "'갓 신화' 윤별컴퍼니 신작 개막...'스테이지 파이터' 김유찬 안무",
+        "source": "YTN",
+        "category": "문화",
+        "time": "42시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idnlMemoxMTBickUxUGFkVWFwcGc2R01tcVVzdEhhNXRQaFVudmJMVlQzblVSRWw2NVZhbVQwYzVpNk1aRzdOcFVRZnlIM2pFa3J5SDduS296X2huQ2c?oc=5",
+        "views": 11916,
+        "pubDate": "Fri, 27 Nov 2026 07:03:00 GMT",
         "trending": "down",
-        "trendPercent": 17,
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBld2NxZlNURW9iZi1tVGU0dFNzLUZPck40bk1Oa28xeUV1LWhGVnVpVnVGeVFwTVE0dEhseUFKeDBaRFdVWTl4U2JG…",
+        "trendPercent": 18,
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idnlMemoxMTBickUxUGFkVWFwcGc2R01tcVVzdEhhNXRQaFVudmJMVlQzblVSRWw2NVZhbVQwYzVpNk1aRzdOcFVR…",
         "keywords": [
-          "최민정",
-          "쇼트트랙",
-          "월드투어",
-          "여자"
+          "신화",
+          "윤별컴퍼니",
+          "신작",
+          "개막스테이지"
         ]
       }
     ],
+    "스포츠": [],
     "사회": [
       {
         "rank": 1,
         "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래",
         "source": "한겨레",
         "category": "사회",
-        "time": "7시간 전",
+        "time": "12시간 전",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
-        "views": 96213,
+        "views": 93444,
         "pubDate": "Sat, 28 Nov 2026 12:54:00 GMT",
         "trending": "up",
-        "trendPercent": 44,
+        "trendPercent": 8,
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGox…",
         "keywords": [
           "대다수에",
@@ -1173,15 +411,72 @@
       },
       {
         "rank": 2,
+        "title": "4개월 전 리만 가설 해결 예언 적중?…내년 1월 22일 세계 대공황 설의 실체",
+        "source": "주간경향",
+        "category": "사회",
+        "time": "10시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16Wk00VlF5RG1ETldFS1l4aTh0RWgzeHctYVMyOEhEaDMyMGhQSHNYM1Y3QU4yMGVWVFoyQVliX00zYk5TQTNQZnRvdGIxQTI2a3Y2QThadG16ZlNaSmc?oc=5",
+        "views": 48110,
+        "pubDate": "Sat, 28 Nov 2026 15:25:00 GMT",
+        "trending": "up",
+        "trendPercent": 36,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE16Wk00VlF5RG1ETldFS1l4aTh0RWgzeHctYVMyOEhEaDMyMGhQSHNYM1Y3QU4yMGVWVFoyQVliX00zYk5TQTNQZnRvdGIxQTI2…",
+        "keywords": [
+          "4개월",
+          "리만",
+          "가설",
+          "해결"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "지구 궤도 핵 전장 만들면…딱 한 발에 ‘위성 전멸’",
+        "source": "경향신문",
+        "category": "사회",
+        "time": "2시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpb0NEQTBqaDA1ZnhYbkdpRkNBb2ZrWkx6UDFFYjItZWo3VzdwSzYwamFRaHVPVWxkNzczX0dKV0hUVW1Yd1NrREVVSHVkbUJPUU9RTUpCSHQ4d9IBX0FVX3lxTE0wa0hxbUFPZkVDMUNTSmpDZnZqUjlCNmZTQzlRckNlOU91MWVjMXJMR2ttQk1acHo4NUVtYTZ5ckh4Z0ZGMzNEU3dOb1JhbXhKdTg2d1JjMjRVbHhHNzBF?oc=5",
+        "views": 32917,
+        "pubDate": "Sat, 28 Nov 2026 23:00:00 GMT",
+        "trending": "up",
+        "trendPercent": 12,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpb0NEQTBqaDA1ZnhYbkdpRkNBb2ZrWkx6UDFFYjItZWo3VzdwSzYwamFRaHVPVWxkNzczX0dKV0hUVW1Yd1NrREVVSHVkbUJP…",
+        "keywords": [
+          "지구",
+          "궤도",
+          "전장",
+          "만들면"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "여우 본성 바꾼 실험… 과학은 이념보다 강했다",
+        "source": "조선일보",
+        "category": "사회",
+        "time": "34시간 전",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODhCUTZYZWItTXVLU1lvLTN1dGZDUHZaa3kzWldLelBKTENoSUUxdFFSVG92MmlEY3R2WUh3U3F5TWZkZ3EwajktZ0tlWVgwdXVoRWtaSXhUVXlZUXJhTWNTbnFLTzNyem1WMm5RWXdQYnFCOHlHaEE5QXlFd3RjRTlJRmM?oc=5",
+        "views": 28660,
+        "pubDate": "Fri, 27 Nov 2026 15:30:00 GMT",
+        "trending": "neutral",
+        "trendPercent": 46,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNODhCUTZYZWItTXVLU1lvLTN1dGZDUHZaa3kzWldLelBKTENoSUUxdFFSVG92MmlEY3R2WUh3U3F5TWZkZ3EwajktZ0tlWVgw…",
+        "keywords": [
+          "여우",
+          "본성",
+          "바꾼",
+          "실험"
+        ]
+      },
+      {
+        "rank": 5,
         "title": "나무 한 그루 없는 붉은 행성에 웬 '유령 숲'…알고 보니 [여기는 화성]",
         "source": "지디넷코리아",
         "category": "사회",
-        "time": "86시간 전",
+        "time": "91시간 전",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HcFdPT18wRE5pZlprUlI0OWpsZVZSRWZPREFVby1HMnFOeElITVpvbUw3YUVBaGxzVTduVExLY1VOaFZjWHhvVmE4YlNoaHJkTi1mU2hn?oc=5",
-        "views": 49849,
+        "views": 22712,
         "pubDate": "Wed, 25 Nov 2026 05:37:40 GMT",
-        "trending": "up",
-        "trendPercent": 38,
+        "trending": "down",
+        "trendPercent": 19,
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HcFdPT18wRE5pZlprUlI0OWpsZVZSRWZPREFVby1HMnFOeElITVpvbUw3YUVBaGxzVTduVExLY1VOaFZjWHhvVmE4YlNoaHJk…",
         "keywords": [
           "나무",
@@ -1191,16 +486,16 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 6,
         "title": "나 지금 날고 있어~ 꽃줄기 붙든 꼬마 카멜레온 ‘찰나의 비행’",
         "source": "한겨레",
         "category": "사회",
-        "time": "7시간 전",
+        "time": "1시간 전",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wMXRya2pvT1VIYmxnWFlPTlJQbmVvZnBjMUJBcFRWMW92RXRTMkpYaDhLUVB6cjFfZHVVUlg5R0llNjNLZWtXVi1wN0tKbGhqblJmVkR5VUltNFhTUENJYWNqT2kxbEYxM05zaTV6aUxTZw?oc=5",
-        "views": 36696,
-        "pubDate": "Sat, 28 Nov 2026 12:52:00 GMT",
-        "trending": "up",
-        "trendPercent": 30,
+        "views": 18710,
+        "pubDate": "Sun, 29 Nov 2026 00:15:00 GMT",
+        "trending": "down",
+        "trendPercent": 41,
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9wMXRya2pvT1VIYmxnWFlPTlJQbmVvZnBjMUJBcFRWMW92RXRTMkpYaDhLUVB6cjFfZHVVUlg5R0llNjNLZWtXVi1wN0tKbGhq…",
         "keywords": [
           "지금",
@@ -1210,54 +505,35 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "'GPT-6.2 아스트라', 218년 된 스케치북 작가 22분 만에 찾아",
-        "source": "AI타임스",
+        "rank": 7,
+        "title": "“공부한 사람만 바보되는 세상”… OO냥이 사태로 번진 ‘AI 블루’",
+        "source": "조선일보",
         "category": "사회",
-        "time": "39시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRDFzZzRlSmV0eFBmNWxPUTBQczg0R3RYbjZSZTNQQWhUR2Y1WE05SDExNnhCWEpCX0F4VGlpeWlCYUJqQThHY1lUTjZqQkpnZW91UnFPb3BRRzg4U0Mta2loVWR3YjVOLXc?oc=5",
-        "views": 29143,
-        "pubDate": "Fri, 27 Nov 2026 04:55:42 GMT",
+        "time": "34시간 전",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWThlNHhMYml0aWpHWmhyMmJ6UUJ3VzFXWlVKWWFta2lEbE9LdGtOMGpwX1FodTRLbWJ1eFZueTJvNU9VZWs0OF9LZTFmRjI5M2lrWnBLSVhVV3drVFBTbEJyWXY1dTFwLU55eF8waGN0dnhVaWZva0xWYVdXWWl2ajFkWm8?oc=5",
+        "views": 19121,
+        "pubDate": "Fri, 27 Nov 2026 15:30:00 GMT",
         "trending": "down",
-        "trendPercent": 42,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRDFzZzRlSmV0eFBmNWxPUTBQczg0R3RYbjZSZTNQQWhUR2Y1WE05SDExNnhCWEpCX0F4VGlpeWlCYUJqQThHY1lUTjZqQkpn…",
+        "trendPercent": 23,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPWThlNHhMYml0aWpHWmhyMmJ6UUJ3VzFXWlVKWWFta2lEbE9LdGtOMGpwX1FodTRLbWJ1eFZueTJvNU9VZWs0OF9LZTFmRjI5…",
         "keywords": [
-          "GPT",
-          "62",
-          "아스트라",
-          "218년"
+          "공부한",
+          "사람만",
+          "바보되는",
+          "세상"
         ]
       },
       {
-        "rank": 5,
-        "title": "구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장",
-        "source": "AI타임스",
-        "category": "사회",
-        "time": "38시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRZzJIdnR3S3NBTTViVE4ydXZ3VWd1ZnJiMmNHZXZmNU5XYWVHVlExOE5Mdks2bUxnRHpGazd2dnhKdmsySkVMQnVDSnBBekJuUl9TNkhLb3ZRZnNEb2VlN3BKSlFBWGJFWXc?oc=5",
-        "views": 23919,
-        "pubDate": "Fri, 27 Nov 2026 06:20:00 GMT",
-        "trending": "neutral",
-        "trendPercent": 48,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBRZzJIdnR3S3NBTTViVE4ydXZ3VWd1ZnJiMmNHZXZmNU5XYWVHVlExOE5Mdks2bUxnRHpGazd2dnhKdmsySkVMQnVDSnBBekJu…",
-        "keywords": [
-          "구글도",
-          "AI",
-          "수학",
-          "연구"
-        ]
-      },
-      {
-        "rank": 6,
+        "rank": 8,
         "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
         "source": "지디넷코리아",
         "category": "사회",
-        "time": "17시간 전",
+        "time": "22시간 전",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uWjB4SThmb3E1MTlVaWpyQUZ1RFp1enJCcnRTb2s3d2F1ckR6NERyVFBQalVMeS1pd3VGb2N4SDZiMzdPTFpOa3RZTGVLTmlHVEpIS0tB?oc=5",
-        "views": 22968,
+        "views": 11508,
         "pubDate": "Sat, 28 Nov 2026 02:51:55 GMT",
-        "trending": "down",
-        "trendPercent": 47,
+        "trending": "neutral",
+        "trendPercent": 17,
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uWjB4SThmb3E1MTlVaWpyQUZ1RFp1enJCcnRTb2s3d2F1ckR6NERyVFBQalVMeS1pd3VGb2N4SDZiMzdPTFpOa3RZTGVLTmlH…",
         "keywords": [
           "운동",
@@ -1267,79 +543,41 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "[단독]‘리트 만점자’ 생명과학 과외 교사, 오늘 경찰 참고인 조사",
-        "source": "경향신문",
+        "rank": 9,
+        "title": "성생활 감소는 세계적 추세? 영국 30년 새 성관계 반토막",
+        "source": "조선일보",
         "category": "사회",
         "time": "90시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hc201c2pNOWhqN2ZTN2ppYjhjaDJDZXNWamhUcUN2eXlULTNHNFRoRFdiR0hHTDBSQlAyVkxyU2ZIV3VpQnp2ZnJRS3BCVkVTSVBLczduOE9HZ9IBX0FVX3lxTFBtQnZCNG0xR3lsZzM0Z2ZqLWpjX3JwMjduRV9WM1N1bGVVX2J3NmtMMWtyVzlGSGRnWlhHS1ZYcWpSOEwyY1pKZ25iVU9zdmkwOV9Ma3FIU2lHRDFYUVZB?oc=5",
-        "views": 17502,
-        "pubDate": "Wed, 25 Nov 2026 01:57:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHpqd0JpcF9GV3VOQlpVMEd4ZjFIMVBpS1RVLWt4Nk9jbjNoTGlSQWt1am5TLThUWGpSaDYzWVp1dEdkbHBKa3A5cURTTzJYTnFTd1hCTkIzdlFMeThfenp0MGpGY1l3WWk2NVF2S1ZScVhqaUQ4TU1oLVJlT185MV9hMA?oc=5",
+        "views": 16739,
+        "pubDate": "Wed, 25 Nov 2026 06:34:54 GMT",
         "trending": "down",
-        "trendPercent": 17,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hc201c2pNOWhqN2ZTN2ppYjhjaDJDZXNWamhUcUN2eXlULTNHNFRoRFdiR0hHTDBSQlAyVkxyU2ZIV3VpQnp2ZnJRS3BCVkVT…",
+        "trendPercent": 21,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHpqd0JpcF9GV3VOQlpVMEd4ZjFIMVBpS1RVLWt4Nk9jbjNoTGlSQWt1am5TLThUWGpSaDYzWVp1dEdkbHBKa3A5cURTTzJY…",
         "keywords": [
-          "단독",
-          "리트",
-          "만점자",
-          "생명과학"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
-        "source": "AI타임스",
-        "category": "사회",
-        "time": "12시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSnVTR3g3MDBGemJZSkQ2UjZNUk9PbEpvQWo4eHJlcldXTDR0NG9QRlVkcmN2RW80cVpqbEE0Z2JGUE5SeTE1eVpleGtiUk9lRlRDR3J0YXhQS2YxTEhxdmN3cFZZWk52WHc?oc=5",
-        "views": 14813,
-        "pubDate": "Sat, 28 Nov 2026 08:09:45 GMT",
-        "trending": "neutral",
-        "trendPercent": 31,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSnVTR3g3MDBGemJZSkQ2UjZNUk9PbEpvQWo4eHJlcldXTDR0NG9QRlVkcmN2RW80cVpqbEE0Z2JGUE5SeTE1eVpleGtiUk9l…",
-        "keywords": [
-          "스페이스X",
-          "우주",
-          "데이터센터",
-          "100만기"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "'GPT-6 아스트라'로 양자 중력 이론 제안…'클로드'로 반박도 등장",
-        "source": "AI타임스",
-        "category": "사회",
-        "time": "40시간 전",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4SVZGMjFUQTBiVEI3azNwaDdFRS0weWtvbVZIaXZBbDRMMnU1SmFUT1kzZjExLWRZOHZCZXZYV2I3a2lwWGFwdFZGbkdMRWx2LUZNYlhKZ3JjRi1JWTNfNHM2LWpsM1p6VGc?oc=5",
-        "views": 13364,
-        "pubDate": "Fri, 27 Nov 2026 03:46:34 GMT",
-        "trending": "neutral",
-        "trendPercent": 30,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA4SVZGMjFUQTBiVEI3azNwaDdFRS0weWtvbVZIaXZBbDRMMnU1SmFUT1kzZjExLWRZOHZCZXZYV2I3a2lwWGFwdFZGbkdMRWx2…",
-        "keywords": [
-          "GPT",
-          "아스트라로",
-          "양자",
-          "중력"
+          "성생활",
+          "감소는",
+          "세계적",
+          "추세"
         ]
       },
       {
         "rank": 10,
-        "title": "AI에 아기의 1,000일 경험을 학습시켰다",
-        "source": "사이언스타임즈",
+        "title": "'GPT-6.2 아스트라', 218년 된 스케치북 작가 22분 만에 찾아",
+        "source": "AI타임스",
         "category": "사회",
-        "time": "68시간 전",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJkZVo2RHJ5aFJhMGtDTnJxVmRHVTNIcFFwaXc0X2JCaW1UcWQ4M3V4OE9WOURQc19aX0N3RmRZSmFfcjlCQ2puRHh0ZVE4R3l1LVRZRFNKbEs3YS1CU2g0MGtMam9SWXh6MDkyTWhRTzc1bXBNbEFjYWJJZlVLMEpmTjc5bTAyM19nNGktdw?oc=5",
-        "views": 9273,
-        "pubDate": "Thu, 26 Nov 2026 00:08:11 GMT",
+        "time": "44시간 전",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRDFzZzRlSmV0eFBmNWxPUTBQczg0R3RYbjZSZTNQQWhUR2Y1WE05SDExNnhCWEpCX0F4VGlpeWlCYUJqQThHY1lUTjZqQkpnZW91UnFPb3BRRzg4U0Mta2loVWR3YjVOLXc?oc=5",
+        "views": 11098,
+        "pubDate": "Fri, 27 Nov 2026 04:55:42 GMT",
         "trending": "down",
-        "trendPercent": 31,
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJkZVo2RHJ5aFJhMGtDTnJxVmRHVTNIcFFwaXc0X2JCaW1UcWQ4M3V4OE9WOURQc19aX0N3RmRZSmFfcjlCQ2puRHh0ZVE4…",
+        "trendPercent": 38,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRDFzZzRlSmV0eFBmNWxPUTBQczg0R3RYbjZSZTNQQWhUR2Y1WE05SDExNnhCWEpCX0F4VGlpeWlCYUJqQThHY1lUTjZqQkpn…",
         "keywords": [
-          "AI에",
-          "아기의",
-          "000일",
-          "경험을"
+          "GPT",
+          "62",
+          "아스트라",
+          "218년"
         ]
       }
     ]
@@ -1347,34 +585,53 @@
   "top10": [
     {
       "rank": 1,
-      "title": "희비 엇갈린 대만 지방선거…집권 민진당 '탄력'·국민당 '고민'",
-      "source": "연합뉴스",
+      "title": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력",
+      "source": "연합뉴스TV",
       "category": "세계",
-      "time": "55분 전",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NYmxnMkY5ZG96RXhXc0hfNDByMG1rUTZIZDU1LXlndGQ0bWRVb2ltNW4tVkdzUVJ2dE16WmlNOFpwVDI0amVXMkc3UXpVMGEyR3l5OUc1MGtDZlHSAWBBVV95cUxQVDBTbVU2VGtHTi1FUzZFNDBoWkRYdkFqb09yUm8taTdWVTE3UEstU2I1RnJKUHZHTnM2QnlWVk9md3g5MjVuWWQxb1hWbWVGVHlJaU1hMGdmeUdfUldMdG0?oc=5",
-      "views": 96009,
-      "pubDate": "Sat, 28 Nov 2026 19:31:46 GMT",
+      "time": "1시간 전",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5",
+      "views": 97507,
+      "pubDate": "Sat, 28 Nov 2026 23:58:00 GMT",
       "trending": "up",
-      "trendPercent": 36,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NYmxnMkY5ZG96RXhXc0hfNDByMG1rUTZIZDU1LXlndGQ0bWRVb2ltNW4tVkdzUVJ2dE16WmlNOFpwVDI0amVXMkc3…",
+      "trendPercent": 6,
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtE…",
       "keywords": [
-        "희비",
-        "엇갈린",
-        "대만",
-        "지방선거"
+        "스페인",
+        "총선",
+        "돌입",
+        "보수"
       ]
     },
     {
       "rank": 2,
+      "title": "'이범수와 이혼' 이윤진, 압구정 구축 아파트 이사..\"당근서 직매물로\" ('소다지니')",
+      "source": "조선일보",
+      "category": "문화",
+      "time": "1시간 전",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeU80WW1rWm8yQi1jWXg1cVZpYlBoZGdhQ21UQ3ZHd0oxdTNDVnVqZkhiMEtOb0NSWlZlVDZQUnozUkRUd1dQcFhqSU4xWkw1eVN2aTZVbW1fdFJRUVpmdW5RY3E4eFBqMHN4MUdtZGFmOExadXpfVThQRXBwZjB5TEh5OXFpZGQ3NmtSbXpnZw?oc=5",
+      "views": 94798,
+      "pubDate": "Sat, 28 Nov 2026 23:55:00 GMT",
+      "trending": "up",
+      "trendPercent": 15,
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPeU80WW1rWm8yQi1jWXg1cVZpYlBoZGdhQ21UQ3ZHd0oxdTNDVnVqZkhiMEtOb0NSWlZlVDZQUnozUkRUd1dQcFhq…",
+      "keywords": [
+        "이범수와",
+        "이혼",
+        "이윤진",
+        "압구정"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래",
       "source": "한겨레",
-      "category": "기술",
-      "time": "7시간 전",
+      "category": "사회",
+      "time": "12시간 전",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5",
-      "views": 94837,
+      "views": 93444,
       "pubDate": "Sat, 28 Nov 2026 12:54:00 GMT",
       "trending": "up",
-      "trendPercent": 22,
+      "trendPercent": 8,
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGox…",
       "keywords": [
         "대다수에",
@@ -1384,73 +641,73 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "‘손정범이 해냈다’ 대전 대파…FC서울, 10년 만에 K리그 정상",
-      "source": "JTBC",
-      "category": "스포츠",
-      "time": "8시간 전",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZkZKM0dXcWpHVUg4M01OckliOXRQMGJIWWd0N29XejFacURDMGEtYTBWck9XZ0xWakhqNm5lRzdWNlFQYUZfanFQMlNXTVRBOThucQ?oc=5",
-      "views": 94541,
-      "pubDate": "Sat, 28 Nov 2026 12:23:00 GMT",
-      "trending": "up",
-      "trendPercent": 6,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZkZKM0dXcWpHVUg4M01OckliOXRQMGJIWWd0N29XejFacURDMGEtYTBWck9XZ0xWakhqNm5lRzdWNlFQYUZfanFQ…",
-      "keywords": [
-        "손정범이",
-        "해냈다",
-        "대전",
-        "대파"
-      ]
-    },
-    {
       "rank": 4,
-      "title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
-      "source": "연합인포맥스",
-      "category": "경제",
-      "time": "19시간 전",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5cEJia3FWSlU3SWdLV1dTd3pHZzhvd0ZEcWZKUFpMNzJ6eVBxdDjSAXRBVV95cUxQNzl1UVUzQ3gwQ2lrNV93dVVnVVZIWDZ6Z3VIRXlRRDd3WkdMaHhJUzM1WTBmRGw2VGQ0OVNDb2EzMlJEeGVnN1ZRWGh1c2dOdXk1RlVkX3JUY2xRSGFrS294bWVFZWQ5WGRrYnV2cnRCQXEtTA?oc=5",
-      "views": 94276,
-      "pubDate": "Sat, 28 Nov 2026 00:27:54 GMT",
+      "title": "'굿파트너2' 장나라, 기막힌 반격 불구..시청률 8%대로 하락 [종합] - 머니투데이",
+      "source": "머니투데이",
+      "category": "문화",
+      "time": "1시간 전",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU3dSRUMwcks3X1RsRHptREJvcjZ2TjJBV3dnT0VVZHFOX2ZnTnMzWF9Nc0ZuSEdxMkNuZEVJVGdqdzRvUV9FYUFoV0N6c3VmMldidGVUVGNLU3F4Y2pEZlRaSEJlTkJhUjRWZEJ5dWd0enfSAXhBVV95cUxPVEE4bWd4TG9jZ1pWSzh6Q1BRMk5nY3B3eFJ0VlVIay1UUVUzZTVDV1podENOMXM0ZkdtTGdMMDV2VnFqdmp1c0xPbmIza2hwYlJ4TU1EWjE4emdJa05lMFBHOWNRZ0YzcWRlcTFBRnEzVEN0OFJjUGE?oc=5",
+      "views": 51022,
+      "pubDate": "Sun, 29 Nov 2026 00:05:34 GMT",
       "trending": "up",
-      "trendPercent": 45,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5…",
+      "trendPercent": 32,
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU3dSRUMwcks3X1RsRHptREJvcjZ2TjJBV3dnT0VVZHFOX2ZnTnMzWF9Nc0ZuSEdxMkNuZEVJVGdqdzRvUV9FYUFo…",
       "keywords": [
-        "외환",
-        "글로벌",
-        "달러",
-        "강세에도"
+        "굿파트너2",
+        "장나라",
+        "기막힌",
+        "반격"
       ]
     },
     {
       "rank": 5,
-      "title": "강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박",
-      "source": "한겨레",
-      "category": "정치",
-      "time": "7시간 전",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDZpZkl5UFhuWGROaWU1eDlqWnoySkU4cWxMZDJqVFNyOEFZX1ZFc0RXbWNMc001cE5EZzVQWERDWmtTRzgzWWFEUVdlV3doM1JmR2hxSFhLcW1nOENOeXFZX3lOamhjRGtZ?oc=5",
-      "views": 93033,
-      "pubDate": "Sat, 28 Nov 2026 12:50:00 GMT",
+      "title": "러 '약한 고리' 때리는 우크라…러 정유시설 3곳 타격",
+      "source": "연합뉴스",
+      "category": "세계",
+      "time": "9시간 전",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVVRCU1QxandMOGRiTHF0U2VSRTBmSGhOS1J1T0FMcW9UUGdlenZaVFlZWTNvMnRlZVhvSGxqYjg2Ml9jTThXN3otb3d0RVB6aDViVzlqMHVIMWvSAWBBVV95cUxPU2FsYnQ5M05QNXR1MEVTb05sVXNyODNkZG9wTS1EMGI4SmNDUUM0X19PZEZReEVGdVpzeUl3MjVhdlZLaE1hdDBWVFRrNzBLZ295LWQ4cnZoQnpvd2k0RUQ?oc=5",
+      "views": 50614,
+      "pubDate": "Sat, 28 Nov 2026 16:09:19 GMT",
       "trending": "up",
-      "trendPercent": 49,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDZpZkl5UFhuWGROaWU1eDlqWnoySkU4cWxMZDJqVFNyOEFZX1ZFc0RXbWNMc001cE5EZzVQWERDWmtTRzgzWWFE…",
+      "trendPercent": 10,
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVVRCU1QxandMOGRiTHF0U2VSRTBmSGhOS1J1T0FMcW9UUGdlenZaVFlZWTNvMnRlZVhvSGxqYjg2Ml9jTThXN3ot…",
       "keywords": [
-        "강금실",
-        "중국",
-        "특별고문",
-        "박근혜"
+        "약한",
+        "고리",
+        "때리는",
+        "우크라"
       ]
     },
     {
       "rank": 6,
+      "title": "4개월 전 리만 가설 해결 예언 적중?…내년 1월 22일 세계 대공황 설의 실체",
+      "source": "주간경향",
+      "category": "사회",
+      "time": "10시간 전",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16Wk00VlF5RG1ETldFS1l4aTh0RWgzeHctYVMyOEhEaDMyMGhQSHNYM1Y3QU4yMGVWVFoyQVliX00zYk5TQTNQZnRvdGIxQTI2a3Y2QThadG16ZlNaSmc?oc=5",
+      "views": 48110,
+      "pubDate": "Sat, 28 Nov 2026 15:25:00 GMT",
+      "trending": "up",
+      "trendPercent": 36,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE16Wk00VlF5RG1ETldFS1l4aTh0RWgzeHctYVMyOEhEaDMyMGhQSHNYM1Y3QU4yMGVWVFoyQVliX00zYk5TQTNQZnRvdGIxQTI2…",
+      "keywords": [
+        "4개월",
+        "리만",
+        "가설",
+        "해결"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "제68회 대학문학상 단편소설 부문 가작 수상 소감",
       "source": "대학신문",
       "category": "문화",
-      "time": "3시간 전",
+      "time": "9시간 전",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMMjBGMmNubDlGaHJjLVB0blBsMGdzUlUwdDdadzVCeU9VVVJBZElUQUdZa1Q2UXZKRUMxbV9HWTNRZnpMSW45ZXZ2bUpsSm51UC12UGpLNE1LWjh1cEpidkhGeDNXTzDSAWtBVV95cUxPZl9jM1Y0ZGoybXVsRHNQbFB6VGxVVEJsdjNNc19oNlRJc3B6TWlDc094MGZiOTBveC04SkF3Q08xMTdyYnJoaWxhVXZaNDk3bVpBSTZ2NlF0UEd0cU5rb3QwOFAzbHc3Z2ZkRQ?oc=5",
-      "views": 90788,
+      "views": 37868,
       "pubDate": "Sat, 28 Nov 2026 16:30:18 GMT",
       "trending": "up",
-      "trendPercent": 11,
+      "trendPercent": 19,
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMMjBGMmNubDlGaHJjLVB0blBsMGdzUlUwdDdadzVCeU9VVVJBZElUQUdZa1Q2UXZKRUMxbV9HWTNRZnpMSW45ZXZ2…",
       "keywords": [
         "제68회",
@@ -1460,79 +717,60 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "나무 한 그루 없는 붉은 행성에 웬 '유령 숲'…알고 보니 [여기는 화성]",
-      "source": "지디넷코리아",
-      "category": "사회",
-      "time": "86시간 전",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HcFdPT18wRE5pZlprUlI0OWpsZVZSRWZPREFVby1HMnFOeElITVpvbUw3YUVBaGxzVTduVExLY1VOaFZjWHhvVmE4YlNoaHJkTi1mU2hn?oc=5",
-      "views": 49849,
-      "pubDate": "Wed, 25 Nov 2026 05:37:40 GMT",
-      "trending": "up",
-      "trendPercent": 38,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HcFdPT18wRE5pZlprUlI0OWpsZVZSRWZPREFVby1HMnFOeElITVpvbUw3YUVBaGxzVTduVExLY1VOaFZjWHhvVmE4YlNoaHJk…",
-      "keywords": [
-        "나무",
-        "그루",
-        "없는",
-        "붉은"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
-      "source": "스포츠경향",
-      "category": "문화",
-      "time": "6시간 전",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESnhCOHB3RmFFT2pDd2hLYkdkQ2NqclBXLTBkeDJXLS1sTEh3UUdOZk5ZT2pSTmF2MVJDUzdPVmd3VDJUd0pfeHhrS0NIdzRYcy15cmVPRUFESnFPRmfSAWNBVV95cUxQQ1cwc24yQjAyczVYR09uQkM2cTlwcGZmNG9NQTlDRk0tc2R3TXNKYU5qQ2FpU0tydWpZUHJsbGNacjJyS0Iwdm9FdTFsTTM3azNvN1FSb2JUMk1EMTJfZ1B6V00?oc=5",
-      "views": 49816,
-      "pubDate": "Sat, 28 Nov 2026 14:10:00 GMT",
+      "title": "지구 궤도 핵 전장 만들면…딱 한 발에 ‘위성 전멸’",
+      "source": "경향신문",
+      "category": "사회",
+      "time": "2시간 전",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpb0NEQTBqaDA1ZnhYbkdpRkNBb2ZrWkx6UDFFYjItZWo3VzdwSzYwamFRaHVPVWxkNzczX0dKV0hUVW1Yd1NrREVVSHVkbUJPUU9RTUpCSHQ4d9IBX0FVX3lxTE0wa0hxbUFPZkVDMUNTSmpDZnZqUjlCNmZTQzlRckNlOU91MWVjMXJMR2ttQk1acHo4NUVtYTZ5ckh4Z0ZGMzNEU3dOb1JhbXhKdTg2d1JjMjRVbHhHNzBF?oc=5",
+      "views": 32917,
+      "pubDate": "Sat, 28 Nov 2026 23:00:00 GMT",
       "trending": "up",
-      "trendPercent": 37,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESnhCOHB3RmFFT2pDd2hLYkdkQ2NqclBXLTBkeDJXLS1sTEh3UUdOZk5ZT2pSTmF2MVJDUzdPVmd3VDJUd0pfeHhr…",
+      "trendPercent": 12,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpb0NEQTBqaDA1ZnhYbkdpRkNBb2ZrWkx6UDFFYjItZWo3VzdwSzYwamFRaHVPVWxkNzczX0dKV0hUVW1Yd1NrREVVSHVkbUJP…",
       "keywords": [
-        "사랑이",
-        "온다",
-        "하석진안희연",
-        "아들"
+        "지구",
+        "궤도",
+        "전장",
+        "만들면"
       ]
     },
     {
       "rank": 9,
-      "title": "100회 맞은 뉴욕 추수감사절 행진…올해도 '케데헌' 더피 떴다",
-      "source": "연합뉴스",
+      "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+      "source": "MBC 뉴스",
       "category": "세계",
-      "time": "1시간 전",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMU1fVVJsQzhfcV8xRVZJTkN1X0pPSEFJNkNWbTF4bmFodGpxX3daUllpZkh3WlE2WF9lcmtCbmpodHVLT29Od2NfNE81eUc5bjU4RUJCOEF3ckXSAWBBVV95cUxOendYaDUtaW9YY25vbmVISmVSeDFTd25wN2ZHYjEwSVFfSjFHS1lZNFhmMWI1SzJmRjM0dmIzcmdQOFJycmZuTVFySXVEMHl3aVJpVEZkT2o5VllEYV81NTc?oc=5",
-      "views": 49424,
-      "pubDate": "Sat, 28 Nov 2026 18:49:01 GMT",
+      "time": "4시간 전",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZjFJQmVhRWhtdW5CZE5QTTMxcVBCcG93Vjd2Q25lYnIyM0lIcklCWFh4dWxzN3BZcGdrWFptZWE5OTJDRW10TmVpQVp3bkl0ZEU2alZHVjFxMTBnQXBJX1pPVFZJR3NoMURkaFdCU2tTbFN50gF0QVVfeXFMTzRpellSR3pGd1dCMlN4d3NxWGMzbERpM0p6c2JjWmtzTUFpdFVucWpzd0o1VGxMakZoWFVCai10cXNTa0dsRTNfOUp3UHJOX1M3Ul9LVEFOdG9fdkVZNWVsczRSUHlISDhjalRjZklhTmVSS0w?oc=5",
+      "views": 32336,
+      "pubDate": "Sat, 28 Nov 2026 21:10:07 GMT",
       "trending": "up",
-      "trendPercent": 21,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMU1fVVJsQzhfcV8xRVZJTkN1X0pPSEFJNkNWbTF4bmFodGpxX3daUllpZkh3WlE2WF9lcmtCbmpodHVLT29Od2Nf…",
+      "trendPercent": 13,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZjFJQmVhRWhtdW5CZE5QTTMxcVBCcG93Vjd2Q25lYnIyM0lIcklCWFh4dWxzN3BZcGdrWFptZWE5OTJDRW10TmVpQVp3bkl0…",
       "keywords": [
-        "100회",
-        "맞은",
-        "뉴욕",
-        "추수감사절"
+        "사우디",
+        "연합군",
+        "남부",
+        "향하던"
       ]
     },
     {
       "rank": 10,
-      "title": "다음 주 청문회 앞둔 젠슨 황, 세계 증시도 '촉각'",
-      "source": "YTN",
-      "category": "경제",
-      "time": "6시간 전",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LVDFtNXVjSVh3dVczd2JNcVZpSWp6eFpZVXRvcUc1ZkdacHlQQWNkeUsySnhPM0d4LTdEMklLUXhlbVJWSkg5TWx0UW5LR3c3UzQwU3k5M3dmSEluT2c?oc=5",
-      "views": 47990,
-      "pubDate": "Sat, 28 Nov 2026 13:59:00 GMT",
-      "trending": "up",
-      "trendPercent": 20,
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LVDFtNXVjSVh3dVczd2JNcVZpSWp6eFpZVXRvcUc1ZkdacHlQQWNkeUsySnhPM0d4LTdEMklLUXhlbVJWSkg5TWx0…",
+      "title": "여우 본성 바꾼 실험… 과학은 이념보다 강했다",
+      "source": "조선일보",
+      "category": "사회",
+      "time": "34시간 전",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODhCUTZYZWItTXVLU1lvLTN1dGZDUHZaa3kzWldLelBKTENoSUUxdFFSVG92MmlEY3R2WUh3U3F5TWZkZ3EwajktZ0tlWVgwdXVoRWtaSXhUVXlZUXJhTWNTbnFLTzNyem1WMm5RWXdQYnFCOHlHaEE5QXlFd3RjRTlJRmM?oc=5",
+      "views": 28660,
+      "pubDate": "Fri, 27 Nov 2026 15:30:00 GMT",
+      "trending": "neutral",
+      "trendPercent": 46,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNODhCUTZYZWItTXVLU1lvLTN1dGZDUHZaa3kzWldLelBKTENoSUUxdFFSVG92MmlEY3R2WUh3U3F5TWZkZ3EwajktZ0tlWVgw…",
       "keywords": [
-        "다음",
-        "청문회",
-        "앞둔",
-        "젠슨"
+        "여우",
+        "본성",
+        "바꾼",
+        "실험"
       ]
     }
   ]
